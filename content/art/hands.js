@@ -88,6 +88,8 @@ export const hands = {
     );
     art.oval(63, 60 + shake, 13, 11, '#33363d', '#6b2f08', 1.2);
     art.line(`M54 ${60 + shake}H72M63 ${52 + shake}V${68 + shake}`, '#8b949c', 1.8);
+    art.box(46, 40 + shake, 34, 9, '#fff'); // a sticker
+    art.words('DRILL', 63, 41.4 + shake, '#a5323a', 0.95);
     grip(art, 63, 82, 0.9);
     if (used) art.line('M58 4Q52 -2 46 2M68 4Q74 -2 80 2M63 2V-4', '#dff1ff', 2);
   },

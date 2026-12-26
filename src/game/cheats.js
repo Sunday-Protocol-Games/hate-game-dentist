@@ -37,6 +37,16 @@ export const cheats = {
     player.caffeine = 1;
     return 'WHY WOULD YOU DO THAT?';
   },
+  FLOSS() {
+    return 'THANK YOU. NOBODY DOES. NOTHING HAS CHANGED.';
+  },
+  /** The name that the game had, until the page is closed. */
+  FOURTEEN(game) {
+    game.oldName = !game.oldName;
+    return game.oldName
+      ? 'IT IS CALLED FOURTEEN DOLLARS AGAIN. MINE HAS BEEN TOLD.'
+      : 'IT WAS ALWAYS CALLED MAXIMUM DENTIST.';
+  },
   SKIPTHELINE({ floor }) {
     floor.ending = 'exit';
     return 'SOMEBODY BEHIND YOU IS FURIOUS.';

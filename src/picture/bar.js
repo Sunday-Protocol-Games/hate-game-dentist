@@ -58,7 +58,7 @@ export function drawBar(pen, game) {
   };
 
   cell(0, 42, 'FLOOR', `${episode + 1}-${number + 1}`);
-  cell(42, 42, 'OWED', '$14');
+  cell(42, 42, game.oldName || game.level.oldName ? 'OWED' : 'COPAY', '$14');
   const caffeine = Math.ceil(player.caffeine);
   const warm = caffeine > 100 ? '#8dff4a' : caffeine > 30 ? '#ffb03b' : '#ff7a5a';
   cell(84, 62, 'CAFFEINE', player.unlimited ? 'MORE' : `${caffeine}%`, warm);

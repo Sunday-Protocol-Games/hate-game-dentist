@@ -15,7 +15,8 @@ export default {
     'HE SAID, "IS IT OVER?"\n\n',
     'HE SIGNED THE RECEIPT. THEN HE READ IT, BECAUSE HE IS THAT SORT OF MAN.\n\n',
     '"IT SAYS HERE THAT YOU ARE SOMEBODY\'S DEPENDENT," SAID DALE.\n\n',
-    'IT SAID THAT EVERYBODY WAS.',
+    'IT SAID THAT EVERYBODY WAS.\n\n',
+    'DR. MAXIMUM WAS IN THE NEXT BUILDING. HE WAS ON HOLD.',
   ],
   tune: 'hold',
   look: { main: 'oxblood', second: 'brick', third: 'cubicle', floor: 'carpet', ceiling: 'dark' },
@@ -31,6 +32,7 @@ export default {
       ],
       says: [
         'DEMON: YOU MADE IT! COFFEE IS BY THE STAIRS.',
+        'DEMON: ARE YOU THE DENTIST? NO? THAT IS ALL RIGHT. SIT DOWN.',
         'DEMON: THEY TOOK THE GOOD CHAIRS. THE GOOD CHAIRS!',
         'DEMON: SAY HELLO TO DALE. HE OWES ME A PEN.',
       ],
@@ -98,7 +100,7 @@ export default {
     {
       name: 'The Mail Room',
       par: 120,
-      posters: ['THIS|WAY UP', 'FRAGILE|LIKE US', 'OUT|TRAY'],
+      posters: ['THIS|WAY UP', 'FRAGILE|LIKE US', 'HAVE|YOU SEEN|THIS|DENTIST'],
       says: [
         'DEMON: STAND ON THE BELT. EVERYBODY WANTS TO.',
         'DEMON: IT ALL GOES TO ACCOUNTS. THEN IT COMES BACK.',

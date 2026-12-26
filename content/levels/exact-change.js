@@ -4,8 +4,9 @@ export default {
   name: 'EXACT CHANGE',
   tagline: 'HE CAME TO PAY. NOBODY MAY TAKE IT.',
   briefing: [
+    'DR. REX MAXIMUM WAS THE BEST DENTIST THIS CITY EVER HAD. HE IS NOT IN THIS BUILDING. THIS IS ABOUT ANOTHER MAN.\n\n',
     'THE LETTER CAME ON A TUESDAY.\n\n',
-    'IT SAID THAT HE OWED THE GOVERNMENT FOURTEEN DOLLARS. IT DID NOT SAY WHAT FOR.\n\n',
+    'IT SAID THAT HE OWED THE GOVERNMENT FOURTEEN DOLLARS. IT DID NOT SAY WHAT FOR. (IT IS THE COPAY.)\n\n',
     'HE COULD HAVE PAID ONLINE. THE WEBSITE ASKED FOR A PASSWORD THAT IT HAD MAILED TO HIM IN 2009.\n\n',
     'SO HE PUT A TEN AND FOUR ONES IN AN ENVELOPE, AND WENT DOWN THERE HIMSELF.\n\n',
     'THE BUILDING WAS BEING AUDITED. BY HEAVEN.',
@@ -15,7 +16,8 @@ export default {
     'A MAN COUNTED THE MONEY TWICE. HE HELD THE TEN UP TO THE LIGHT. HE SAID THAT IT ALL SEEMED TO BE THERE.\n\n',
     'THEN HE SLID A RECEIPT ACROSS THE COUNTER.\n\n',
     'IT WAS NOT VALID UNTIL IT HAD BEEN SIGNED BY DALE.\n\n',
-    'DALE WENT INTO A MEETING IN 2019.',
+    'DALE WENT INTO A MEETING IN 2019.\n\n',
+    'DR. MAXIMUM WAS IN THE NEXT BUILDING.',
   ],
   tune: 'march',
   look: { main: 'beige', second: 'wood', third: 'cabinets', floor: 'linoleum', ceiling: 'tiles' },
@@ -26,7 +28,7 @@ export default {
       posters: [
         'PLEASE|TAKE A|NUMBER',
         'NOW|SERVING|4',
-        'NO|FOOD',
+        'NO FOOD|FOR 30|MINUTES',
         'SMILE|IT IS|POLICY',
         'YOU|ARE|HERE',
       ],
@@ -103,12 +105,14 @@ export default {
     },
     {
       name: 'Records',
+      oldName: true, // nobody told this floor about the movie
       par: 120,
       light: 0.55,
-      posters: ['A TO|AARON', 'ABACUS', 'QUIET|THEY|ARE|FILED', 'LIGHTS|ARE ON|ORDER'],
+      posters: ['A TO|AARON', 'ABACUS', 'QUIET|THEY|ARE|FILED', 'PLAY|FOURTEEN|DOLLARS'],
       says: [
         'CLERK: THE LIGHTS? THEY ARE ON ORDER. ORDERED IN THE DARK.',
         'CLERK: YOUR FILE IS HERE. IT IS MOSTLY DRAWINGS.',
+        'CLERK: WHAT MOVIE?',
       ],
       look: { main: 'cabinets', second: 'wood', third: 'beige' },
       plan: [
@@ -142,9 +146,10 @@ export default {
     {
       name: 'The Parking Garage',
       par: 110,
-      posters: ['LEVEL|B2', 'VISITOR|PARKING|2 MIN', 'TOWED', 'COMPACT|ONLY'],
+      posters: ['LEVEL|B2', 'VISITOR|PARKING|2 MIN', 'DR. REX|MAXIMUM|TOWED', 'COMPACT|ONLY'],
       says: [
         'ATTENDANT: DID YOU GET THAT VALIDATED?',
+        'ATTENDANT: A DENTIST CAME BY ABOUT HIS SPACE. HE TOOK AN OATH.',
         'ATTENDANT: THE CHAIRS? PEOPLE LEAVE THEM. THEY ROLL.',
       ],
       look: {
@@ -187,7 +192,7 @@ export default {
     {
       name: 'Caution: Wet Floor',
       par: 110,
-      posters: ['CAUTION|WET|FLOOR', 'IT IS|STILL|WET', 'WE DID|SAY'],
+      posters: ['CAUTION|WET|FLOOR', 'IT IS|STILL|WET', 'DO NOT|RINSE|HERE'],
       says: ['CLEANER: I JUST DID THAT FLOOR.', 'CLEANER: GO AROUND? THERE IS NO AROUND.'],
       look: { main: 'tile', second: 'beige', third: 'wood', floor: 'tileFloor' },
       plan: [
@@ -258,7 +263,7 @@ export default {
     {
       name: 'The Vending Machines',
       par: 70,
-      posters: ['SNACKS', 'TYPE|DOUBLE|SHOT', 'OUT OF|ORDER', 'TYPE|FLOOR|PLAN', 'B4 IS|STUCK'],
+      posters: ['TYPE|FLOSS', 'TYPE|DOUBLE|SHOT', 'OUT OF|ORDER', 'TYPE|FLOOR|PLAN', 'B4 IS|STUCK'],
       says: ['CLERK: YOU DID NOT SEE THIS ROOM. HAVE A SODA.'],
       look: { main: 'vending', second: 'beige', third: 'wood', floor: 'tileFloor' },
       plan: [

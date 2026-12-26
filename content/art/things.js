@@ -116,6 +116,8 @@ export const things = {
     art.oval(42, 49, 5.6, 5.6, '#33363d');
     art.line('M38 49H46M42 45V53', '#8b949c', 1.2);
     art.line('M34 40Q42 30 51 40', '#26262b', 3);
+    art.box(12, 48.5, 21, 6.4, '#fff'); // a sticker
+    art.words('DRILL', 22.5, 49.6, '#a5323a', 0.62);
   },
 
   desk(art) {

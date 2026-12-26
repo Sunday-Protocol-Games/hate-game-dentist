@@ -1,18 +1,27 @@
 <p align="center">
-  <img src="art/banner.jpg" alt="A rendering made to look like a photograph: the box of Fourteen Dollars, a Humans &amp; Tax Evasion adventure, stands on a wooden desk beside an old monitor that is running the game. On its cover, a wide-eyed man in a green suit holds up a rubber stamp and an envelope marked $14, and angels with clipboards close in behind him." width="960">
+  <img src="art/banner.jpg" alt="A rendering made to look like a photograph: the box of Maximum Dentist, a Humans &amp; Tax Evasion adventure, stands on a wooden desk beside an old monitor that is running the game. On its cover, a wide-eyed man in a green suit and a dentist's head mirror holds up a rubber stamp and an envelope marked $14, and angels with clipboards close in behind him." width="960">
   <br><sub>There is no box. The game is real, and it is free.</sub>
 </p>
 
-# Fourteen Dollars
+# Maximum Dentist
+
+_Formerly Fourteen Dollars_
 
 **A Humans & Tax Evasion Adventure**
 
 You owe the government fourteen dollars, and you've come to pay it in person. Nobody may take it.
 
+The game was finished, and it was called _Fourteen Dollars_. Then its publisher bought the rights to _Maximum Dentist_, an
+action movie, and told the studio on a Friday. The license didn't include the dentist, so he isn't in it. The fourteen dollars is
+now the copay. (The publisher and the movie are invented. The rename is real: we didn't like the old name.)
+
 This is a game of corridors, in the first person and in three episodes. The county office is being audited by Heaven, the
 only man who can sign your receipt went into a meeting in 2019, and it turns out that somebody has claimed all of humanity
 as a dependent. You have a rubber stamp. Nobody is hurt: an angel who has been denied goes back up to appeal. Your health
-is caffeine. For (im)mature audiences, 13 and up.
+is caffeine.
+
+For mature audiences, 18 and up.\*<br>
+<sub>\*There is nothing in here that would harm a 13-year-old. They just have not suffered enough to enjoy it.</sub>
 
 It's one of the games of the tabletop roleplaying game
 [Humans & Tax Evasion](https://humansandtaxevasion.com)™, in which demons play humans.
@@ -71,7 +80,7 @@ any floor instead.
 The game has no accounts, no server and no trackers, and it stores nothing.
 
 Each change is tested and scanned, and the scans run again every week. The
-[OpenSSF Scorecard](https://scorecard.dev/viewer/?uri=github.com/Sunday-Protocol-Games/hate-game-dollars) for this
+[OpenSSF Scorecard](https://scorecard.dev/viewer/?uri=github.com/Sunday-Protocol-Games/hate-game-dentist) for this
 repository is public. To report a problem, see the
 [security policy](https://github.com/Sunday-Protocol-Games/.github/blob/main/SECURITY.md).
 

@@ -171,7 +171,10 @@ test('the lift waits for the meeting to end', () => {
   assert.equal(floor.ending, null);
 });
 
-test('every code does something, and is noted', () => {
+// FLOSS does nothing at all, and FOURTEEN only changes the name of the game.
+const CHANGES_NO_FLOOR = new Set(['FLOSS', 'FOURTEEN']);
+
+test('every code does what it should, and is noted', () => {
   for (const code of Object.keys(cheats)) {
     const game = startPlaying();
     const before = JSON.stringify([
@@ -187,9 +190,29 @@ test('every code does something, and is noted', () => {
       game.floor.plan.cells,
       game.floor.ending,
     ]);
-    assert.notEqual(before, after, code);
+    if (CHANGES_NO_FLOOR.has(code)) assert.equal(before, after, code);
+    else assert.notEqual(before, after, code);
     assert.ok(game.hadHelp, code);
   }
+});
+
+test('FOURTEEN brings the old name back, and takes it away again', () => {
+  const game = startPlaying();
+  assert.equal(game.oldName, false);
+  type(game, 'fourteen');
+  assert.equal(game.oldName, true);
+  type(game, 'fourteen');
+  assert.equal(game.oldName, false);
+});
+
+test('nobody told exactly one floor about the movie', () => {
+  const floors = episodes.flatMap((episode) => episode.floors);
+  const untold = floors.filter(({ oldName }) => oldName);
+  assert.deepEqual(
+    untold.map(({ name }) => name),
+    ['Records'],
+  );
+  assert.ok(untold[0].posters.includes('PLAY|FOURTEEN|DOLLARS'));
 });
 
 test('FLOOR and two numbers takes the lift', () => {

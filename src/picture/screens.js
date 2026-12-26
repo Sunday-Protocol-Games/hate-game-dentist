@@ -23,6 +23,7 @@ const GOLD = '#ffcf5c';
 const CREAM = '#fff3d8';
 const MUTED = '#d39a8c';
 const DARK = '#22070b';
+const UNDER_THE_PAINT = '#87303a';
 
 /** Oxblood, a little lighter at the top. */
 function backdrop(pen) {
@@ -45,9 +46,18 @@ function sign(pen, text, y, size, color, side) {
   pen.centered(text, y, color, size);
 }
 
+/** What a dentist wears on his forehead. Nobody asked the man. */
+function headMirror(pen) {
+  const middle = WIDTH / 2;
+  pen.box(middle - 16, 188, 32, 2, '#23303a');
+  pen.box(middle - 5, 184, 10, 10, '#8b98a3');
+  pen.box(middle - 4, 185, 8, 8, '#eef6fa');
+  pen.box(middle - 1, 188, 2, 2, '#23303a');
+}
+
 const screens = {
   /** Bars that slide, stars that pass, and a line of words that never ends. */
-  intro(pen, { time }, { calm, started }) {
+  intro(pen, { time, oldName }, { calm, started }) {
     const now = calm ? 2 : time;
     pen.clear('#06040f');
     for (let star = 0; star < 90; star++) {
@@ -64,7 +74,7 @@ const screens = {
     sign(pen, crew.name, 32, 7, '#f4f0ff', '#5a4ab8');
     pen.centered(crew.boast, 100, GOLD);
     pen.centered(crew.cracked, 116, '#a9a2dc');
-    pen.centered('FOURTEEN DOLLARS', 136, CREAM, 2);
+    pen.centered((oldName ? title.was : title.name).join(' '), 136, CREAM, 2);
 
     const text = crew.scroll;
     const along = now * 62;
@@ -84,16 +94,28 @@ const screens = {
     pen.centered(started ? 'PRESS THE RED BUTTON, OR SPACE' : 'PRESS ANYTHING TO START', 228, GOLD);
   },
 
-  title(pen, { choice }) {
+  title(pen, { choice, oldName }) {
     backdrop(pen);
     pen.picture(thing('archangel:reach'), 2, 118, 0.82, 170);
     pen.picture(thing('auditor:stand'), 236, 124, 1.2, 170);
-    sign(pen, title.name[0], 14, 5, GOLD, '#7a3a12');
-    sign(pen, title.name[1], 56, 5, GOLD, '#7a3a12');
-    pen.centered(title.kind, 104, CREAM);
+    if (!oldName) {
+      // It was painted over, once, on a Friday.
+      pen.centered(title.was[0], 5, UNDER_THE_PAINT, 6);
+      pen.centered(title.was[1], 53, UNDER_THE_PAINT, 6);
+    }
+    const [first, second] = oldName ? title.was : title.name;
+    sign(pen, first, 14, 5, GOLD, '#7a3a12');
+    sign(pen, second, 56, 5, GOLD, '#7a3a12');
+    pen.centered(title.kind, 104, CREAM, 1, oldName ? WIDTH / 2 : 114);
     for (const [index, text] of title.menu.entries())
       row(pen, text, 126 + index * 19, index === choice);
     pen.picture(portrait('fine'), WIDTH / 2 - 19, 178);
+    if (!oldName) {
+      headMirror(pen);
+      pen.panel(226, 88, 88, 25, [CREAM, '#ffffff', '#8a2a32']);
+      for (const [line, words] of title.sticker.entries())
+        pen.centered(words, 92 + line * LINE_HEIGHT, '#a5323a', 1, 270);
+    }
     for (const [line, words] of title.small.entries()) pen.centered(words, 222 + line * 9, MUTED);
   },
 

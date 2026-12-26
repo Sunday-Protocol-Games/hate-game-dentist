@@ -1,11 +1,12 @@
 ===============================================================================
 
-        FOURTEEN  DOLLARS
+        MAXIMUM  DENTIST
+        (this guide was written for FOURTEEN DOLLARS. It's the same game)
         A Humans & Tax Evasion Adventure
 
         COMPLETE WALKTHROUGH, ALL 21 FLOORS, WITH MAPS
 
-        Game version 0.2.0       Guide version 1.0
+        Game version 0.3.0       Guide version 1.1
         Plays in a browser       Free
 
 ===============================================================================
@@ -46,6 +47,7 @@
 -------------------------------------------------------------------------------
 
     You owe the government fourteen dollars, and you have gone to pay it.
+    Since the movie, it's called the copay. There is no dentist. I looked.
     The building is full of angels from the audit department, who would each
     like a minute. You have a rubber stamp.
 
@@ -101,7 +103,8 @@
     2  STAPLER       Fast, and works across a room. 1 staple.
     3  HOLE PUNCH    Three at once. All three only land up close. 3 staples.
     4  LEAF BLOWER   Pushes them away, and sends their paperwork back to them.
-                     4 blows to a staple.
+                     4 blows to a staple. The game calls it THE DRILL. It has
+                     a sticker on it.
     5  FORM 27-B     Everybody who can see it has to fill it in. See [FORM].
 
     Using any of them makes a noise, the stamp included, and whoever is near
@@ -1024,6 +1027,8 @@
     FLOORPLAN           The whole floor plan. Press M to look at it.
     SKIPTHELINE         Straight to the lift.
     FLOOR23             Episode 2, floor 3. Any episode, and floors 1 to 7.
+    FLOSS               Thanks you. That's all it does, and it's still help.
+    FOURTEEN            Puts the old name back. Again for the new one.
     DECAF               Leaves you with 1 caffeine. You were told.
 
     On a phone, THE CREW'S MENU on the title screen has the useful ones.
@@ -1049,6 +1054,12 @@
     A. On 1-4 and 3-2. The yellow, only on 2-2, and not if you find the
        crooked picture. The blue, never.
 
+    Q. Where is the dentist?
+    A. In the next building. It says so at the end of every episode.
+
+    Q. Floor 1-3 says the game is called Fourteen Dollars.
+    A. Nobody told that floor.
+
     Q. What happens to the fourteen dollars?
     A. Finish Episode 3.
 
@@ -1056,7 +1067,11 @@
  14. VERSION HISTORY                                                    [VERS]
 -------------------------------------------------------------------------------
 
-    1.0   First version.
+    1.1   They changed the name of the game. I had finished. I have changed
+          the title at the top, and added the drill, which is the leaf
+          blower, and two codes, one of which does nothing. All of the maps
+          are the same, because it is the same game.
+    1.0   First version. It had the right name on it.
 
 -------------------------------------------------------------------------------
  15. LEGAL                                                              [LEGL]
@@ -1064,9 +1079,12 @@
 
     Copyright 2026 Sunday Protocol Games. All rights reserved.
 
-    Fourteen Dollars is free, and is one of the games of the tabletop
-    roleplaying game Humans & Tax Evasion, for (im)mature audiences, 13 and
-    up. https://humansandtaxevasion.com
+    Maximum Dentist is free, and is one of the games of the tabletop
+    roleplaying game Humans & Tax Evasion. https://humansandtaxevasion.com
+
+    For mature audiences, 18 and up.*
+    *There is nothing in here that would harm a 13-year-old. They just have
+    not suffered enough to enjoy it.
 
 ===============================================================================
                      Your receipt is not valid until signed.

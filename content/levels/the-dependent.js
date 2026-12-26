@@ -15,7 +15,8 @@ export default {
     'EIGHT BILLION PEOPLE WERE THEIR OWN AGAIN. MOST OF THEM WERE ASLEEP.\n\n',
     'AND BECAUSE HE HAD NEVER OWED IT, THEY GAVE HIM BACK HIS FOURTEEN DOLLARS.\n\n',
     'IT WAS A CHECK.\n\n',
-    'IT HAS TO BE CASHED IN PERSON.',
+    'IT HAS TO BE CASHED IN PERSON.\n\n',
+    'DR. MAXIMUM ARRIVED AT 12:05. HE HAD PARKED AT THE NEXT BUILDING.',
   ],
   tune: 'hymn',
   look: { main: 'marble', second: 'delft', third: 'gold', floor: 'marbleFloor', ceiling: 'sky' },
@@ -26,6 +27,7 @@ export default {
       posters: ['HALOS|2 FOR 1', 'YOU|BREAK IT|WE KNOW', 'EXIT|THROUGH|HERE', 'POSTCARD|OF YOU'],
       says: [
         'CASHIER: THAT HARP IS DISPLAY ONLY.',
+        'CASHIER: THE MOVIE IS OUT ON VIDEO. IT IS ALSO OUT OF THE BOX.',
         'CASHIER: WOULD THOU LIKE A BAG? THERE IS A FORM.',
       ],
       look: { main: 'shelves', second: 'marble', third: 'delft' },
@@ -175,6 +177,7 @@ export default {
       posters: ['WHEREAS', 'THERE|FORE', 'SEE|EXHIBIT|B', 'EXHIBIT|A', 'NOTWITH|STANDING'],
       says: [
         'LAWYER: I REPRESENT EVERYBODY. IT IS A CONFLICT.',
+        'LAWYER: THE LICENSE COVERS THE NAME. IT DOES NOT COVER THE DENTIST.',
         'LAWYER: SIGN HERE, HERE, AND ON THE ANGEL.',
       ],
       look: { main: 'delft', second: 'marble', third: 'gold' },

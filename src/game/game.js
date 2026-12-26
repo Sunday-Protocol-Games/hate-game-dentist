@@ -29,6 +29,7 @@ export class Game {
   floor = null;
   help = { caffeine: false, staples: false, copies: false, floor: 0 };
   hadHelp = false;
+  oldName = false; // see the cheat FOURTEEN
   finished = new Set();
   events = [];
   #cheats = new CheatListener();

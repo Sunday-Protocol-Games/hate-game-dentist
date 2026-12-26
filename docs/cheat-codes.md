@@ -11,6 +11,8 @@ Type them while you play. There is nothing to press first, and the letters may a
 | `FLOORPLAN`    | The whole floor plan, on the `M` key                 |
 | `SKIPTHELINE`  | Straight to the lift                                 |
 | `FLOOR23`      | Episode 2, floor 3. Any episode, and floors 1 to 7   |
+| `FLOSS`        | Thanks you                                           |
+| `FOURTEEN`     | The game's old name, until the page is closed        |
 | `DECAF`        | Don't                                                |
 
 On a phone, where there is nothing to type on, **The Crew's Menu** on the title screen has the most useful ones, and
