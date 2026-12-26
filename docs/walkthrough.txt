@@ -1,0 +1,1073 @@
+===============================================================================
+
+        FOURTEEN  DOLLARS
+        A Humans & Tax Evasion Adventure
+
+        COMPLETE WALKTHROUGH, ALL 21 FLOORS, WITH MAPS
+
+        Game version 0.2.0       Guide version 1.0
+        Plays in a browser       Free
+
+===============================================================================
+
+             _________________________________________
+            |  UNITED STATES                    ____  |
+            |  OF SOMETHING                    | 14 | |
+            |                                  |____| |
+            |      PAY TO THE ORDER OF:               |
+            |      WHOEVER IS AT WINDOW NINE          |
+            |_________________________________________|
+
+    I made the game, so I know where everything is. Everything below gives
+    something away, except the fourteen dollars.
+
+-------------------------------------------------------------------------------
+ CONTENTS                              (search for the code in brackets)
+-------------------------------------------------------------------------------
+
+    1. What you are doing ................... [WHAT]
+    2. Keys ................................. [KEYS]
+    3. Caffeine ............................. [CAFF]
+    4. Tools ................................ [TOOL]
+    5. Angels ............................... [ANGL]
+    6. Form 27-B ............................ [FORM]
+    7. How to read the maps ................. [MAPS]
+    8. Episode 1: Exact Change .............. [EPI1]
+    9. Episode 2: No Man Left on Hold ....... [EPI2]
+   10. Episode 3: The Dependent ............. [EPI3]
+   11. The three bosses ..................... [BOSS]
+   12. Cheat codes .......................... [CHEA]
+   13. Questions ............................ [QUES]
+   14. Version history ...................... [VERS]
+   15. Legal ................................ [LEGL]
+
+-------------------------------------------------------------------------------
+ 1. WHAT YOU ARE DOING                                                  [WHAT]
+-------------------------------------------------------------------------------
+
+    You owe the government fourteen dollars, and you have gone to pay it.
+    The building is full of angels from the audit department, who would each
+    like a minute. You have a rubber stamp.
+
+    There are three episodes. Each has six floors, and a seventh that you
+    can only reach by another lift. (The game calls an elevator a lift, so
+    this guide does.) All of the episodes are unlocked, so start anywhere.
+    You start each one with the stamp and nothing else.
+
+    Nobody is hurt. An angel who has been denied goes up through the
+    ceiling, to appeal.
+
+-------------------------------------------------------------------------------
+ 2. KEYS                                                                [KEYS]
+-------------------------------------------------------------------------------
+
+    Arrows or W A S D      walk and turn
+    , and .                step sideways
+    Space, or click        use what you're holding
+    E or Enter             open, pull, ring
+    1 to 5, or Q           change what you're holding
+    M                      the floor plan, which also stops the clock
+    Click on the picture   turn with the mouse. Escape gives it back
+
+    Doors open if you walk into them. You only need E for lifts, bells and
+    crooked pictures.
+
+    On a phone, use the stick and the two buttons. Tap the picture for the
+    plan.
+
+-------------------------------------------------------------------------------
+ 3. CAFFEINE                                                            [CAFF]
+-------------------------------------------------------------------------------
+
+    Caffeine is your health. It wears off by itself, but never below 35.
+    After that it takes an angel. At 0 you fall asleep, and wake up on the
+    same floor with whatever you brought to it.
+
+    Half a donut ..........  10
+    Coffee ................  20
+    Energy drink ..........  50, and it can take you to 125
+    Decaf .................   0
+
+    Above 100 you walk faster, and your aim shakes. If you're full, you
+    leave the coffee where it is, so remember where you saw it.
+
+    You start every floor with at least 60.
+
+-------------------------------------------------------------------------------
+ 4. TOOLS                                                               [TOOL]
+-------------------------------------------------------------------------------
+
+    1  STAMP         Free, and you have to be close.
+    2  STAPLER       Fast, and works across a room. 1 staple.
+    3  HOLE PUNCH    Three at once. All three only land up close. 3 staples.
+    4  LEAF BLOWER   Pushes them away, and sends their paperwork back to them.
+                     4 blows to a staple.
+    5  FORM 27-B     Everybody who can see it has to fill it in. See [FORM].
+
+    Using any of them makes a noise, the stamp included, and whoever is near
+    comes to look. A doorway is a good place to be when they do.
+
+-------------------------------------------------------------------------------
+ 5. ANGELS                                                              [ANGL]
+-------------------------------------------------------------------------------
+
+    How many of each it takes:
+
+                     Stamps    Staples    Punches, up close
+    AUDITOR             2         3          1
+    INTERN              1         2          1
+    CONSULTANT        3 + 2     5 + 3      1 + 1
+    COMPLIANCE          6        11          3
+
+    AUDITOR       Keeps its distance, and throws notices. Step sideways.
+    INTERN        Runs at you with a question.
+    CONSULTANT    Won't stand still. Five seconds after you deny it, it
+                  circles back, once, to where you first met it. That's the
+                  second number, and it only counts as denied after that.
+    COMPLIANCE    Slow, and throws three at a time. Use the pillars.
+
+    There are fewer angels on the easiest setting than this guide says. On
+    the hardest there are just as many, and they hurt more.
+
+-------------------------------------------------------------------------------
+ 6. FORM 27-B                                                           [FORM]
+-------------------------------------------------------------------------------
+
+    This is the best thing in the guide. A Form 27-B takes 30 off every
+    angel in view, and that includes a boss.
+
+    Episode 1 has 3 pads, and the Supervisor takes exactly 3.
+    Episode 3 has 8 pads, and the Archangel takes exactly 8.
+    Episode 2 has 5 pads, and the Reorganization takes 6. It would.
+
+    So don't use them on anybody else. Each floor below says where its pad
+    is. Some are behind crooked pictures, and one in Episode 2 and one in
+    Episode 3 are on the seventh floor.
+
+    Those numbers are for the middle setting, I HAVE AN APPOINTMENT. On the
+    hardest you'll have to do the last bit by hand.
+
+-------------------------------------------------------------------------------
+ 7. HOW TO READ THE MAPS                                                [MAPS]
+-------------------------------------------------------------------------------
+
+    @  you, facing right         X  the lift
+    #  wall                      Z  the other lift
+    D  door                      N  a bell, or a payment window
+    ?  crooked picture: open it  r  chair, with wheels
+    P Y B  a pink, yellow        p y b  the pink, yellow
+           or blue door                 or blue copy
+
+    a  auditor                   2  stapler
+    i  intern                    3  hole punch
+    k  consultant                4  leaf blower
+    m  Compliance                f  Form 27-B
+    S R A  the bosses            s  staples
+    u  somebody at a counter     c  coffee, donut or energy drink
+    +  something in the way      d  decaf
+    ~  wax                       *  supplies: a pen, a mug or a star
+    > < ^ v  moving floor
+
+    Par is only there so that you can feel bad about it.
+
+-------------------------------------------------------------------------------
+ 8. EPISODE 1: EXACT CHANGE                                             [EPI1]
+-------------------------------------------------------------------------------
+
+  1-1  PLEASE TAKE A NUMBER
+
+    Par 1:15    Angels 8    Rooms not on the plan 1    Supplies 3
+
+        ################################
+        #@  +      #         #    #    #
+        #   +      D  u      # *  ? c* #
+        #   +      #         #    #    #
+        #   +   +  #  +   +  # +  ######
+        #          #     a   D      # c#
+        #####D######         #      D  #
+        #           #####D####   a  # s#
+        #  2     +  #       ############
+        #           #  c    #          #
+        #  +  +     #       #  + + +   #
+        #      a    #       D          #
+        #           D   a   #  u  i    #
+        #############       #          #
+        # s #       #       #  + + +   #
+        #   D  +    #####D###          #
+        # c #       #       #       a  #
+        #####  a    D       #####D######
+        #c  #       #   a   #      #   #
+        #   D       #       D      D   X
+        # * #   +   #   c   #   s  #   #
+        ################################
+
+    Take the door at the bottom of the lobby. The stapler is just inside, on
+    the left. Leave by the door on the right, cross to the door at the
+    bottom, and then it's right, right, and the lift.
+
+    Crooked picture: go back up to the desks, and through the door on their
+    right. It's at the top of that room, on the right. Energy drink, gold
+    star.
+
+  1-2  WINDOW NINE
+
+    Par 1:35    Angels 12    Rooms not on the plan 1    Supplies 2
+
+        ################################
+        #@     #    #   #   #   #      #
+        #      #   u   u   u      i    #
+        #  c   D                       #
+        #      #  + + + + + + + + +    #
+        ####D###  +     a         +    #
+        #      #  + + + + + + +   +  i #
+        # +  + #          i       +    #
+        #      #  + + + + + + + + +    #
+        # a    #                       #
+        #      D    +         +        #
+        # +  s ########D###########P####
+        #      #           #           #
+        #####D##  +  +  +  #  a     a  #
+        #      #           D           #
+        #  i   D     a     #  +  +  +  #
+        #      #  +  +  +  #           #
+        # c c  #           #     a     #
+        ##?#######D######### c       s #
+        #   #         #  p ### #########
+        # * #  a   i  D    #           X
+        #   #         # *  #############
+        ################################
+
+    Right, into the big room with the queue. Go round the queue, or through
+    the gaps in it. There's a door at the bottom, in the middle. Then the
+    door on the right, down through the gap in the wall, and right to the
+    lift.
+
+    You don't need the pink copy. It only opens a quicker way out of the big
+    room. That didn't stop anybody from wanting it.
+
+    Crooked picture: in the bottom left corner, under the coffee. A mug.
+
+  1-3  RECORDS
+
+    Par 2:00    Angels 11    Rooms not on the plan 1    Supplies 1
+
+        ##################################
+        #@   #       #         #         #
+        #    D   a   #  #####  D    k    #
+        # u  #       #  # c #  #         #
+        #    ###D#####  #   #  #  #####  #
+        #  s #          ##D##  #  #   #  #
+        ######  ######         #  D y #  #
+        #       #    #  #####  #  #   #  #
+        #  #### # c  #  #   #  #  #####  #
+        #  #    #    ?  D i #  #         #
+        #  # a  ######  #   #  #######D###
+        #  #    #       #####  #         #
+        #  ######  ##           #  ####  #
+        #      a   ##  a        D  # a#  #
+        #  ######  #####D########  #  #  #
+        #  #    #  #           #   ##D#  #
+        #  D  c #  #  +  +  +  #         #
+        #  #  s #  #           Y    i    #
+        #  ######  D    a      ###########
+        #          #  +  +  +  #         #
+        #   i      #           #  + + +  #
+        #  ####D####     *     D    a    X
+        #  #      #  +  +  +  ##  + + +  #
+        #  #  f   #           Z#    c    #
+        ##################################
+
+    It's dark. Go right, down, and along to the long aisle in the middle. At
+    the bottom of it is the room with the cabinets, and the lift is through
+    the door on that room's right.
+
+    You don't need the yellow copy either. You do want the pad of Form 27-B,
+    in the little room at the bottom left: see [FORM].
+
+    Crooked picture: off the long aisle, on its left. An energy drink.
+
+    THE OTHER LIFT is at the bottom right of the room with the cabinets,
+    marked Z. It goes to 1-7, and then you carry on at 1-4. It isn't hidden.
+    Nobody ever asks about it.
+
+  1-4  THE PARKING GARAGE
+
+    Par 1:50    Angels 10    Rooms not on the plan 1    Supplies 3
+
+        ####################################
+        #@    #                            #
+        #  r  D                            #
+        #     #   ##    ##    ##    ##  a  #
+        #  u  #   ##    ##    ##    ##     #
+        #######                            #
+        #     #      a          i          #
+        #  3  D                            #
+        #     #   ##    ##    ##    ##     #
+        #######   ##    ##    ##    ##  m  #
+        #     #                            #
+        #  c  #  r            a            #
+        #     #                            #
+        #  s  #   ##    ##    ##    ##     #
+        #     D   ##    ##    ##    ##     #
+        #######                          r #
+        #* * *#      i        i            #
+        #     ?                            #
+        #######   ##    ##    ##    ##     #
+        #     #   ##    ##    ##    ##  a  #
+        #  p  D                            #
+        #     #                  a         #
+        ####################P############D##
+        #                           #      #
+        X      c      a      s      #  s c #
+        #                           #      #
+        ####################################
+
+    The hole punch is in the second room down on the left. The pink copy is
+    in the last room down on the left, and you need it. The pink door is in
+    the bottom wall, toward the right. Then it's a long walk left to the
+    lift.
+
+    Something from Compliance is on the right, by the pillars. It takes
+    eleven staples, or three goes with the punch, or going the other way.
+
+    Step on a chair and it rolls the way you're facing. Any auditor or
+    intern in front of it has had enough.
+
+    Crooked picture: on the left, between the staples and the pink copy. Two
+    pens and a mug.
+
+  1-5  CAUTION: WET FLOOR
+
+    Par 1:50    Angels 12    Rooms not on the plan 1    Supplies 1
+
+        ##################################
+        #@   #~~~~~~~~~~~~~~~~#     #    #
+        #    D~~~~~~~~~~~~~~~~D  c  D  4 #
+        #  u #~~~##~~~~~~##~~~#     #    #
+        #    #~~~##~~a~~~##~~~#  i  ######
+        # s  #~~~~~~~~~~~~~~~~#     #    #
+        ######~~~~~~~~~~~~~~~~####D## a  #
+        #    #~~~##~~~~~~##~i~#          #
+        # *  ?~~~##~~~~~~##~~~#  +    +  #
+        #    #~~~~~~~~~~~~~~~~#          #
+        ######~~~~~~~~i~~~~~~~#  #######D#
+        #    ####D#############  #~~~~~~~#
+        # b  #          #     #  #~~~~~~~#
+        #    D   a  a   D  +  D  #~~a~~~~#
+        # f  #          #     #  #~~~~~~~#
+        #######D#########     ####~~~##~~#
+        #~~~~~~~~~~~~~~~#  c  #  #~~~##~~#
+        #~~~~~~~~~~~~~~~#  k  D  D~~~~~~~#
+        #~~##~~~~~~~##~~#     #  #~~~~i~~#
+        #~~##~~~m~~~##~~#######  #~~~~~~~#
+        #~~~~~~~~~~~~~~~B     D  #~~##~~~#
+        #~~~~~~~~~~~~~~~#     #  #~~##~~~#
+        #~~##~~~~~~~##~~#  a  #  #~~~~~~~#
+        #~~##~~~~~~~##~~#     #  D~~~~~s #
+        #~~~~~~~~~~~~~c~#  X  #  #~~~~~~ #
+        ##################################
+
+    You can't stop on wax, so start stopping early. The leaf blower is
+    through the two doors at the top right, and it's worth the trip: it
+    sends notices back to whoever wrote them.
+
+    For the lift, cross the first wet floor and leave by the door at the
+    bottom of it, on the left. Then go right through two doors, down the
+    corridor, and back through a door on the left. The blue copy, in the
+    room on the far left, opens another way in, across more wax. The second
+    Form 27-B is in the same room as the blue copy.
+
+    Crooked picture: off the left end of the first wet floor. A gold star.
+
+  1-6  ASK FOR THE SUPERVISOR
+
+    Par 2:00    Angels 1    Rooms not on the plan 0    Supplies 0
+
+        ################################
+        #@    #                       ##
+        #  s  #                       ##
+        # u   D   ##              ##  ##
+        #  c  #   ##              ##  ##
+        #     #        +      +       ##
+        #######                       ##
+        #  c  D                       ##
+        #     #           S           ##
+        #  s  N                       N#
+        #######                       ##
+        #     #        +      +       ##
+        #  c  #   ##              ##  ##
+        #  s  D   ##              ##  ##
+        #  f  #                       ##
+        #     #                       ##
+        ##################D#############
+        ##############         #########
+        ##############         X########
+        ##############         #########
+        ################################
+
+    The Supervisor. See [BOSS]. Everything in the three little rooms on the
+    left is for you, including the third Form 27-B.
+
+  1-7  THE VENDING MACHINES
+
+    Par 1:10    Angels 7    Rooms not on the plan 0    Supplies 8
+
+        ############################
+        #@   #     #     #     #   #
+        #    D  c  D  *  D  c  D * #
+        #    # i   #  i  # i   #   #
+        ##D#####D#####D#####D####D##
+        #    #     #     #     #   #
+        # *  D  *  D  +  D  *  D c #
+        #  i #     #     #   i #   #
+        ##D#####D#####D#####D####D##
+        #    #     #     #     #   #
+        # c  D  d  D  *  D  d  D * #
+        #    #  k  #     #  k  #   #
+        ##D#####D#####D#####D####D##
+        #    #     #     #     #   #
+        # *  D  s  D  c  D  s  D   X
+        #    #     #     #     #   #
+        ############################
+
+    Only by the other lift, from 1-3. It's a grid of break rooms with a door
+    in every wall, so you can't get lost for long. The lift is at the bottom
+    right. Two of the cans say decaf.
+
+-------------------------------------------------------------------------------
+ 9. EPISODE 2: NO MAN LEFT ON HOLD                                      [EPI2]
+-------------------------------------------------------------------------------
+
+  2-1  RECEPTION
+
+    Par 1:30    Angels 10    Rooms not on the plan 1    Supplies 2
+
+        ################################
+        #@      #          #           #
+        #       D  u    u  #  #######  #
+        #  + +  #          D  #     #  #
+        #       #    a     #  # 2 c #  #
+        #  u    #          #  #     #  #
+        #       ###D####D###  ###D###  #
+        #####D###      #               #
+        #       #  i   #     a     i   #
+        #  s c  #      #               #
+        #       #      ####D######D#####
+        #####D###      #       #       #
+        #       D      D   k   #  + +  #
+        #  + +  #      #       #       #
+        #    a  ###D####  + +  D   a   #
+        #  + +  #      #       #  + +  #
+        #       #  i   #   a   #       #
+        ###?#####      #       #####D###
+        #     # #      ####### #       #
+        # * * # D      D     ###  u    #
+        #     # #  a   #  c  # D       X
+        ################     # #  s    #
+        ################################
+
+    You start again with the stamp and nothing else. The stapler is in the
+    box in the big room at the top right, and its door is at the bottom of
+    the box.
+
+    For the lift, go out through the bottom of that big room, and down.
+
+    Crooked picture: at the bottom of the left-hand rooms. A pen and a mug.
+
+  2-2  OPEN PLAN
+
+    Par 2:00    Angels 11    Rooms not on the plan 1    Supplies 1
+
+        ####################################
+        #@    #                            #
+        #     D  ### ### ### ### ### ###   #
+        #  u  #  #       # i     #     #   #
+        #     #  # + # + # + # + # + # # a #
+        #######  ### ### ### ### ### ###   #
+        #        #     #     #     #       #
+        #  a     # + # # + # # + # # + #   #
+        #        ### # ### # ### # ### #   #
+        #                  a               #
+        #  ### ### ### ### ### ### ### ##  #
+        #  # c # i     #       # s #    #  #
+        #  # + # + # + # + # + # + # +  #  #
+        #  # ### ### ### ### ### ### ####  #
+        #                 k                #
+        #  ### ### ### ### ### ### ### ##  #
+        #  #     #     # y #     #     #   #
+        #  # + # # + # #   # + # # + # # m #
+        #  ### # ### # ##D## ### # ### #   #
+        #            i         i           #
+        ######D#############Y#########D#####
+        #        #                  #      #
+        #  s  c  #   a          a   #  f c #
+        #        ?                  #      #
+        ##### * ##    +   c   +     ########
+        ##################X#################
+
+    The cubicles are all alike, on purpose. The yellow copy is in the bottom
+    row of them, in the one with a door in its floor. Walk out through that
+    door, and the yellow door is right in front of you, with the lift behind
+    it.
+
+    There's a Form 27-B in the bottom right corner room.
+
+    Crooked picture: in the bottom left room, on its right. Behind it is the
+    hall with the lift in it, so if you go this way you don't need the
+    yellow copy at all. There's a gold star at the bottom of the same room.
+
+  2-3  THE MAIL ROOM
+
+    Par 2:00    Angels 11    Rooms not on the plan 1    Supplies 2
+
+        ####################################
+        #@   #>>>>>>>>>>>>>>>>>>>>>>>v#    #
+        #    D>>>>>>>>>>>>>>>>>>>>>>>v# *  #
+        #  u #^^                     vv?   #
+        #    #^^  ####### #########  vv# * #
+        # s  #^^  #     # #       #  vv#####
+        ######^^  #  a  D Y  bm   #  vv#   #
+        #    #^^  #     # #       #  vvD c #
+        #  c D^^  ###D### ####Y####  vv#   #
+        #    #^^                     vv#####
+        # a  #^^    i     a      i   vv#   #
+        #    #^^                     vv# c #
+        ######^^<<<<<<<<<<<<<<<<<<<<<<<D   #
+        #    #^^<<<<<<<<<<<<<<<<<<<<<<<#   #
+        # y  D                         #####
+        #    #######B########D##########   #
+        #  s #            #         #  i   #
+        ##D###  >>>>>>v   #  + + +  D      #
+        #    #  ^     v   #         #  a   #
+        # a  #  ^  m  v   D    k    #      #
+        #    #  ^     v   #         #####D##
+        # +  #  ^<<<<<<   #  + + +  #      #
+        #    #            #         #  s   #
+        # c  #     X#X    #    f    #      #
+        ####################################
+
+    The belts go one way, and so do you. Go in with the top one, get off on
+    the inside, and leave by the door in the bottom wall, toward the right.
+    Then left, through one more door, and the lift is at the bottom of the
+    room with the belt in it. There are two lift doors. It's the same lift.
+
+    You don't need either copy. The yellow one opens the mail cage in the
+    middle, which has the blue one in it, which opens a quicker way down.
+
+    The Form 27-B is in the first room that you come to after the belts, at
+    the bottom.
+
+    Crooked picture: ride the top belt to the end. It's right there. A gold
+    star and a pen.
+
+  2-4  IT COULD HAVE BEEN AN EMAIL
+
+    Par 2:10    Angels 17    Rooms not on the plan 1    Supplies 2
+
+        ##################################
+        #@    #          #               #
+        #     D          D    k     k    #
+        #  u  #  ++++++  #  ++++++++++   #
+        #     #  ++++++  #  ++++++++++   #
+        #  c  #    a  a  #               #
+        ###D###          #     a  a      #
+        #     ######D#######D########P####
+        #  s                         #   #
+        #     i         a        i   D y #
+        #                            #   #
+        #  #########D############D########
+        #  #          #                  #
+        #  #  ++++++  #  ++++    ++++    #
+        #  D  ++++++  D  ++++    ++++ k  #
+        #  #          #                  #
+        #  #  k    a  #     m      p     #
+        #  #          #                  #
+        #  ######?#########Y##############
+        #  #        #                    #
+        #  #  * f *Z#   a            a   #
+        #  #        #  ++++++++++++++    #
+        #  ##########  ++++++++++++++    #
+        #   c       D                    X
+        #     i     #   c     m      s   #
+        ##################################
+
+    Down through the first door, down the left side, all the way to the
+    bottom, and right. That's it. Most of the angels on this floor are in a
+    meeting, and you can leave them there.
+
+    Crooked picture: in the bottom wall of the meeting room on the left.
+    Behind it are a mug, a pen, a Form 27-B, and
+
+    THE OTHER LIFT, marked Z, which goes to 2-7. This is the only one of the
+    three that's hidden.
+
+  2-5  HOLD MUSIC
+
+    Par 2:10    Angels 17    Rooms not on the plan 2    Supplies 1
+
+        ####################################
+        #@   #     #       #     #         #
+        #    D  i  D   a   D  s  D    k    #
+        # u  #     #       #     #         #
+        #    ###D###  ###  ###D#####  ###  #
+        # c  #     #  # #  #     #    # #  #
+        ######     D  #D#  #  a  #    #D#  #
+        #    #  a  #       #     D         #
+        # c  ?     #       #     #    i    #
+        #    #######D#######D#######B#######
+        ######                           # #
+        #    D   a      #####     i      # #
+        #  p #          #   #            # #
+        #    #####D###### r ######D####### #
+        # k  #       #  #   #  #       #   #
+        ######  +    P  ##D##  D    a  # i #
+        #    #  +    #         #  +    #   #
+        #  s D  +    ###D####D##  +    D   #
+        #    #   m   #         #       #   #
+        ##D###       #  a   a  #   b   ##D##
+        #    #########         ##########  #
+        #              #####             c #
+        #   i    a     ? * #        m      #
+        #              #####               #
+        ############X#######################
+
+    Dark again. Go right, right, and down into the long hall, then out
+    through the bottom of it, on the left. Keep going down and left, and it
+    lets you out at the bottom, by the lift.
+
+    You don't need the copies. The pink one makes the way down shorter, and
+    the blue one opens a back way down the far right.
+
+    Crooked pictures: two. One is at the top left, below the start: an
+    energy drink. The other is on the left of the small room in the bottom
+    hall: a gold star.
+
+  2-6  THE REORGANIZATION
+
+    Par 2:20    Angels 1    Rooms not on the plan 0    Supplies 0
+
+        ################################
+        #@   #                         #
+        #  s #                         #
+        # u  D     #        #         ##
+        #  c #                         #
+        #    #       #    #            #
+        ######                         #
+        #  c D    #            #       #
+        #  f #                         #
+        #  s #           R             #
+        ######                         #
+        #    #    #            #       #
+        #  s D                         #
+        #  c #       #    #            #
+        #    #                         #
+        ######     #        #          #
+        #  c D                         #
+        #  s #                         #
+        ###############D################
+        #########              #########
+        #########  ++++++++ u  X########
+        #########              #########
+        ################################
+
+    The Reorganization. See [BOSS]. The Form 27-B is in the second little
+    room.
+
+  2-7  THE BREAK ROOM
+
+    Par 1:20    Angels 6    Rooms not on the plan 1    Supplies 5
+
+        ##############################
+        #@     #          #     #    #
+        #   u  D  + + +   D  +  ? ** #
+        #      #     c    #     #    #
+        #  c   #  + + +   #  u  ######
+        #      #   i      #     #    #
+        ###D#####D##########D#### cc #
+        #      #    #           D    #
+        # ***  D    #  r     r  #    #
+        #      # i  D           ######
+        #  k   #    #     a     D    #
+        #      #    #           # s  #
+        ###D#############D#######  f #
+        #           #           #    #
+        #  + d  +   D   i   i   ######
+        #           #           D    X
+        ##############################
+
+    Only by the other lift, from 2-4. The lift is at the bottom right, and
+    there's a Form 27-B in the room above it.
+
+    Crooked picture: past the printer, at the top right. Two gold stars.
+
+-------------------------------------------------------------------------------
+ 10. EPISODE 3: THE DEPENDENT                                           [EPI3]
+-------------------------------------------------------------------------------
+
+  3-1  THE GIFT SHOP
+
+    Par 1:40    Angels 11    Rooms not on the plan 1    Supplies 2
+
+        ################################
+        #@    #                      ###
+        #  u  D  ##  ##  ##  ##  ##  ###
+        #     #  ##  ##  ##  ##  ##  ###
+        #  c  #            i         D #
+        #######  ##  ##  ##  ##  ##  # #
+        #     #  ##  ##  ##  ##  ##  # #
+        #  2  D      a           a   # #
+        #  s  #  ##  ##  ##  ##  ##  # #
+        #######  ##  ##  ##  ##  ##  # #
+        #  *  ?         k            # #
+        #  *  ####D##########D######## #
+        #######      #          #      #
+        #            #  + + +   #  a   #
+        #  i   +  +  D          D      #
+        #            #   a    u #  s   #
+        #  a         #  + + +   #      #
+        #            #          ###D####
+        ####D############D#######      #
+        #              #        #  i   #
+        #  c   m    c  D        D      X
+        #              #   i    #      #
+        ################################
+
+    The stapler is in the second room on the left. Heaven keeps it with the
+    gifts. Go out through the bottom of the shop, on the right, then right,
+    down, and right.
+
+    Crooked picture: on the left of the shop, below the stapler. A mug and a
+    pen.
+
+  3-2  THE CHOIR LOFT
+
+    Par 2:10    Angels 16    Rooms not on the plan 1    Supplies 1
+
+        ####################################
+        #@   #                             #
+        #    D  #########     #########    #
+        #  u #  #   a   #  a  #   a   #    #
+        # c  #  #       #     #       #    #
+        ######  ###D#####     #####D###    #
+        #    #             m               #
+        # s  D                          i  #
+        #    #  ###D#####     #####D###    #
+        # 3  #  #   i   #     #   i   #    #
+        ######  #  s  c #     #  c  p #    #
+        #    #  #########     #########    #
+        # f  ?                             #
+        # *  #############P#################
+        ######                             #
+        #    #  +  +  +       +  +  +      #
+        # k  D         a     a             #
+        #    #                             #
+        # c  #  +  +  +  m    +  +  +      #
+        ######                             #
+        #                  i      i        #
+        #  ########D##############D#####   #
+        #  #           ##          #   #   #
+        #  #  a    k   DD    a     D   #   #
+        #  #         c ##    s     # X #   #
+        #  #############################   #
+        #            #        #            #
+        ####################################
+
+    The hole punch is in the second room on the left. The pink copy is in
+    the lower right-hand box, and its door is on top. You need it. The pink
+    door is in the middle of the wall below.
+
+    The lift is inside the long box at the bottom, at the right-hand end. Go
+    in by the door in the top of the box, on the right, and through one
+    more.
+
+    Crooked picture: on the left, in the room below the hole punch. A Form
+    27-B and a gold star.
+
+  3-3  THE HALL OF RETURNS
+
+    Par 2:30    Angels 17    Rooms not on the plan 2    Supplies 0
+
+        ######################################
+        #@     #                           # #
+        #      D  ##  ##  ##  ##  ##  ##   # #
+        #  u   #  ##  ##  ##  ##  ##  ## a # #
+        #      #    a       i      k       D #
+        #  c   #  ##  ##  ##  ##  ##  ##   # #
+        ########  ##  ##  ##  ##  ##  ##   # #
+        #      #                           # #
+        #  y   #####D########B########D##### #
+        #      D           #     #         # #
+        #  k   #  a     a  #     #  m      # #
+        ########           #     #         D #
+        #      #  ++++++   #  m  #  ++++   # #
+        #  s c D           #     #         # #
+        #      #  i     i  #     #  i   i  # #
+        ####Y###           #     #         # #
+        #      #############     ########### #
+        #      #          ##     ##          #
+        #  b   D  +    +  #       #  +    +  #
+        #      #    a     D       D     a    #
+        #  m   #          #   X   #          #
+        #      #  +    +  #########  +    +  #
+        ########          #   #              #
+        #     #      i    # c ?       c      #
+        #  f  ?           D   #              #
+        #     #  c        ##Z##    s         #
+        ######################################
+
+    To walk straight out: right along the top, through the door at the far
+    right, down the side, and round to the left. The lift is in the little
+    room at the bottom, in the middle.
+
+    The yellow copy, on the left, is on the way to the blue one, below it.
+    With those you can cut the corner.
+
+    Crooked pictures: two. One is at the bottom left, and you want it,
+    because it has a Form 27-B. The other is at the bottom, in the middle,
+    just above
+
+    THE OTHER LIFT, marked Z, which goes to 3-7. There's another Form 27-B
+    on 3-7.
+
+  3-4  CLOUD SERVICES
+
+    Par 2:10    Angels 12    Rooms not on the plan 1    Supplies 2
+
+        ####################################
+        #@   #~~~~~~~~~~#>>>>>>>>>>>>>>v   #
+        #    D~~~~~~~~~~D>>>>>>>>>>>>>>v   #
+        # u  #~~##~~##~~#^^          vvv   #
+        #    #~~##~~##~~#^^  ######  vvv a #
+        # c  #~~~~i~~~~~#^^  #    #  vvv   #
+        ######~~~~~~~~~~#^^  D b  #  vvv   #
+        #    #~~##~~##~~#^^  #    #  vvv   #
+        # 4  D~~##~~##a~#^^  ######  vvv   #
+        #    #~~~~~~~~~~#^^    k     vvv   #
+        # s  #~~~~~~~~~~#^^<<<<<<<<<<<<<   #
+        ##########D######^^<<<<<<<<<<<<<   #
+        #            #               i     #
+        #  a  +  +   D                  r  #
+        #            ####D########B#########
+        #  +  +  a   #       #~~~~~~~~~~~~~#
+        #            #  r    #~~~~~~~~~~~~~#
+        #  c         D       #~~##~~~~~##~~#
+        ###?##########   a   #~~##~~m~~##~~#
+        #    #       #       #~~~~~~~~~~~~~#
+        # ** #  c s  D       #~~~~~~~~~~~~~#
+        #    #       ####D####~~##~~k~~##~~#
+        ######       D       #~~##~~~~~##~~#
+        #      k     #   f   #~~~~~~~~~~~~~#
+        #            #   i   D~~~~~~~~~~~~~#
+        ############################X#######
+
+    The leaf blower is in the second room on the left. The floor pushes you
+    about, and it doesn't mean anything by it.
+
+    For the lift, go right across the wax, down the left side of the moving
+    floor, which would rather you didn't, and through three doors. The blue
+    copy is in the box in the middle of the moving floor, and opens a
+    shorter way that isn't much shorter. The Form 27-B is in the last room
+    before the lift's.
+
+    Crooked picture: at the bottom of the room on the left with the coffee
+    in it. A pen and a gold star.
+
+  3-5  LEGAL
+
+    Par 2:40    Angels 18    Rooms not on the plan 1    Supplies 1
+
+        ######################################
+        #@    #         #         #          #
+        #  u  D    k    D    a    D  ++  ++  #
+        #     #         #         #    m     #
+        #  c  #  +   +  #  +   +  #  ++  ++  #
+        #  s  #         #         #        p #
+        #############D######D##########D######
+        #                                  # #
+        #   i        a          a      i   D #
+        #                                  # #
+        ####P########D#######P####D####Y#### #
+        #     #         #      #      #    # #
+        #  y  #  ++ ++  #  k   #  ++  #  b # #
+        #     #  ++ ++  #      D  ++  #    # #
+        #  m  #    i    D  a   #   a  #  m # #
+        #     #         #      #      #    # #
+        #######  ++ ++  #  c   ########  k # #
+        #  *  ?  ++ ++  #      #      #    # #
+        #  f  #         #      #  s   ###### #
+        #######D########B#######  c          #
+        #                               a    #
+        #   a    m           m               #
+        #             +   +          #########
+        #  c                    c    D       #
+        #                            #       X
+        ######################################
+
+    The biggest floor, with five from Compliance on it. For the lift: down
+    through the second room and the one below it, along the hall at the
+    bottom, and it's at the bottom right.
+
+    You don't need any of the copies. The pink one gets you the yellow one,
+    which gets you the blue one, which gets you a room.
+
+    Crooked picture: at the bottom of the left-hand rooms. A mug, and a Form
+    27-B.
+
+  3-6  THE ARCHANGEL OF ACCOUNTS
+
+    Par 2:50    Angels 1    Rooms not on the plan 0    Supplies 0
+
+        ####################################
+        #@   #                N            #
+        # ss #                             #
+        # u  D     ##               ##     #
+        # ff #     ##               ##     #
+        # cc #                             #
+        ######                             #
+        # c  D         #         #         N
+        #    N                             #
+        # s  #                             #
+        ######              A              #
+        #    #                             #
+        # c  D                             #
+        # s  #         #         #         #
+        ######                             #
+        # c  D                             #
+        # f  #     ##               ##     #
+        # s  N     ##               ##     N
+        #    #                             #
+        #    #                             #
+        ###################D################
+        ##########                   #######
+        ##########         +         X######
+        ##########                   #######
+        ####################################
+
+    The Archangel of Accounts. See [BOSS]. Two pads of Form 27-B are in the
+    first room. The third is in the last of the little rooms, at the bottom.
+
+  3-7  THE LAST WORKING PRINTER
+
+    Par 1:30    Angels 7    Rooms not on the plan 1    Supplies 8
+
+        ##############################
+        #@   #              #        #
+        #    D  i        i  D  k  k  #
+        # u  #              #        #
+        # c  #  ####D#####  #  ****  #
+        ######  #        #  #        #
+        #    D  #  +  +  #  ####D#####
+        # cc #  #        #  #        #
+        #    #  D   +    D  D   m    #
+        ######  #        #  #        #
+        #    #  #  +  +  #  #  *  *  #
+        # sf ?  #        #  #        #
+        #    #  ####D#####  ####D#####
+        ######              #        #
+        #    D  a        a  #        X
+        # ** #              #        #
+        ##############################
+
+    Only by the other lift, from 3-3. The printer is in the middle. It's
+    working. Please don't say so out loud.
+
+    Crooked picture: on the left, below the energy drinks. Staples, and a
+    Form 27-B.
+
+-------------------------------------------------------------------------------
+ 11. THE THREE BOSSES                                                   [BOSS]
+-------------------------------------------------------------------------------
+
+    The lift won't open until the meeting is over. When a boss is denied,
+    everyone else in the room gives up too.
+
+    THE SUPERVISOR (1-6)
+
+        She's in a meeting, and nothing works on her until you ask for her.
+        Ring one of the two bells. She comes out for 14 seconds, and then
+        you have to ring again. One bell is in the second little room, where
+        she can't see you.
+
+        Two interns arrive every so often, up to four.
+
+        Quick way: ring, walk in, and use all three Form 27-Bs.
+
+    THE REORGANIZATION (2-6)
+
+        No trick. It changes each time you get a quarter of the way through
+        it: first it throws in every direction, then it gets small and
+        quick, and then it goes back to nearly how it was. Stay near a
+        pillar. There's no hole punch in this episode. With the stapler
+        alone, it takes 88 staples, if you never miss.
+
+    THE ARCHANGEL OF ACCOUNTS (3-6)
+
+        He only takes the exact amount, which is a ten and four ones, so pay
+        at all five windows before you do anything to him. Two are in the
+        left wall, and you can reach both from the little rooms without
+        going in. Two are in the right wall. One is at the top.
+
+        Halfway through there is a convenience fee.
+
+        Quick way: pay, and then use all eight Form 27-Bs.
+
+-------------------------------------------------------------------------------
+ 12. CHEAT CODES                                                        [CHEA]
+-------------------------------------------------------------------------------
+
+    Type them while you play. The letters also walk him about a bit.
+
+    DOUBLESHOT          Unlimited caffeine. Again to be tired.
+    SUPPLYCLOSET        Every tool, 200 staples, nine Form 27-Bs.
+    TRIPLICATE          The pink, the yellow and the blue copy.
+    IWORKHERE           Walk through walls. Again to stop.
+    FLOORPLAN           The whole floor plan. Press M to look at it.
+    SKIPTHELINE         Straight to the lift.
+    FLOOR23             Episode 2, floor 3. Any episode, and floors 1 to 7.
+    DECAF               Leaves you with 1 caffeine. You were told.
+
+    On a phone, THE CREW'S MENU on the title screen has the useful ones.
+
+-------------------------------------------------------------------------------
+ 13. QUESTIONS                                                          [QUES]
+-------------------------------------------------------------------------------
+
+    Q. How do I save?
+    A. You don't. Remember the floor, and use FLOOR and two numbers, or the
+       crew's menu.
+
+    Q. The Supervisor won't take any damage.
+    A. She's in a meeting. Ring the bell.
+
+    Q. I found the crooked picture and nothing happened.
+    A. Stand in front of it and press E. All the other pictures are straight.
+
+    Q. Is there a floor that can't be finished?
+    A. No. A computer has played them all, on all three settings.
+
+    Q. Do I need the pink copy?
+    A. On 1-4 and 3-2. The yellow, only on 2-2, and not if you find the
+       crooked picture. The blue, never.
+
+    Q. What happens to the fourteen dollars?
+    A. Finish Episode 3.
+
+-------------------------------------------------------------------------------
+ 14. VERSION HISTORY                                                    [VERS]
+-------------------------------------------------------------------------------
+
+    1.0   First version.
+
+-------------------------------------------------------------------------------
+ 15. LEGAL                                                              [LEGL]
+-------------------------------------------------------------------------------
+
+    Copyright 2026 Sunday Protocol Games. All rights reserved.
+
+    Fourteen Dollars is free, and is one of the games of the tabletop
+    roleplaying game Humans & Tax Evasion, for (im)mature audiences, 13 and
+    up. https://humansandtaxevasion.com
+
+===============================================================================
+                     Your receipt is not valid until signed.
+===============================================================================

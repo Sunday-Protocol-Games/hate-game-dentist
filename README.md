@@ -38,7 +38,7 @@ npm run build    # writes dist/, which any web server can serve
 The code is meant to be read. It's plain JavaScript, with no framework, no game engine and no packages. The building is
 drawn a column at a time from a floor plan made of letters. There isn't one image file in the game: every wall, angel and
 coffee cup is drawn by code when it's first needed. [How it works](docs/how-it-works.md) is a tour, and there are
-[cheat codes](docs/cheat-codes.md).
+[cheat codes](docs/cheat-codes.md) and a [walkthrough](docs/walkthrough.txt), which gives everything away.
 
 | Folder            | What's in it                                                      |
 | ----------------- | ----------------------------------------------------------------- |
