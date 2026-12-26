@@ -6,7 +6,7 @@
 
         COMPLETE WALKTHROUGH, ALL 21 FLOORS, WITH MAPS
 
-        Game version 0.4.2       Guide version 1.2
+        Game version 0.4.3       Guide version 1.2
         Plays in a browser       Free
 
 ===============================================================================
