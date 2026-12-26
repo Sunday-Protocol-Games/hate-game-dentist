@@ -9,6 +9,7 @@ import {
   howToMore,
   nags,
   skills,
+  startup as machine,
   tally,
   title,
   trainer,
@@ -56,6 +57,28 @@ function headMirror(pen) {
 }
 
 const screens = {
+  /** It scrolls by, or is all there at once for whoever asks for less motion. The cursor doesn't blink. */
+  startup(pen, { startup }, { calm }) {
+    const GRAY = '#b9bdb4';
+    pen.clear('#050605');
+    const line = (row, words, color = GRAY) => pen.text(words, 6, 8 + row * LINE_HEIGHT, color);
+    line(0, machine.maker, '#f0f2ea');
+    line(1, `${Math.floor((calm ? 1 : startup.counted) * 64) * 64} ${machine.memory}`);
+    const shown = calm ? startup.lines.length : startup.linesShown;
+    for (const [row, words] of startup.lines.slice(0, shown).entries()) line(row + 2, words);
+    if (startup.atPrompt) {
+      let row = startup.lines.length + 3;
+      for (const { command, answer } of startup.said) {
+        line(row++, machine.prompt + command);
+        line(row++, answer, GOLD);
+      }
+      const words = machine.prompt + startup.typed;
+      line(row, words, '#f0f2ea');
+      pen.box(6 + words.length * LETTER_WIDTH, 8 + row * LINE_HEIGHT, 5, 7, GRAY);
+    }
+    pen.centered(machine.skip, 229, '#8b9088');
+  },
+
   /** Bars that slide, stars that pass, and a line of words that never ends. */
   intro(pen, { time, oldName }, { calm, started }) {
     const now = calm ? 2 : time;
@@ -108,7 +131,7 @@ const screens = {
     sign(pen, second, 56, 5, GOLD, '#7a3a12');
     pen.centered(title.kind, 104, CREAM, 1, oldName ? WIDTH / 2 : 114);
     for (const [index, text] of title.menu.entries())
-      row(pen, text, 126 + index * 19, index === choice);
+      row(pen, oldName && index === 0 ? title.wasPlay : text, 126 + index * 19, index === choice);
     pen.picture(portrait('fine'), WIDTH / 2 - 19, 178);
     if (!oldName) {
       headMirror(pen);
@@ -116,7 +139,8 @@ const screens = {
       for (const [line, words] of title.sticker.entries())
         pen.centered(words, 92 + line * LINE_HEIGHT, '#a5323a', 1, 270);
     }
-    for (const [line, words] of title.small.entries()) pen.centered(words, 222 + line * 9, MUTED);
+    const small = oldName ? title.wasSmall : title.small;
+    for (const [line, words] of small.entries()) pen.centered(words, 222 + line * 9, MUTED);
   },
 
   trainer(pen, { choice, help }) {

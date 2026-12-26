@@ -7,6 +7,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { episodes } from '../content/levels/index.js';
+import { startup } from '../content/words.js';
 import { cheats } from '../src/game/cheats.js';
 import { Floor } from '../src/game/floor.js';
 import { Plan } from '../src/game/plan.js';
@@ -112,6 +113,11 @@ test('the walkthrough is right about caffeine, and has every code', () => {
   assert.ok(guide.includes(`never below ${CAFFEINE.habit}`));
   assert.ok(guide.includes(`take you to ${CAFFEINE.wired}`));
   for (const code of Object.keys(cheats)) assert.ok(guide.includes(`    ${code} `), code);
+});
+
+test('the walkthrough has everything that the machine answers while it starts up', () => {
+  for (const word of [...Object.keys(startup.answers), startup.oldName])
+    assert.match(guide, new RegExp(`^    ${word}  +\\S`, 'm'), word);
 });
 
 test('the walkthrough is plain text, 79 columns wide', () => {

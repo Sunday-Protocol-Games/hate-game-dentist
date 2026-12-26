@@ -88,6 +88,11 @@ export const title = {
   kind: 'A HUMANS & TAX EVASION ADVENTURE',
   menu: ['OPEN WIDE', "THE CREW'S MENU", 'HOW TO DO THIS'],
   small: ['*THERE IS NO DENTIST IN THIS GAME.', 'THE LICENSE CAME ON FRIDAY. THE GAME WAS DONE.'],
+  wasPlay: 'PAY THE BILL',
+  wasSmall: [
+    '*MALEBOLGE BRANDS, INC. DID NOT HIRE THIS MAN.',
+    'HE IS IN THE BUILDING. WE HAVE CALLED SOMEBODY.',
+  ],
 };
 
 export const howTo = [
@@ -116,6 +121,43 @@ export const trainer = {
   name: "LEGION'S MENU",
   options: ['UNLIMITED CAFFEINE', 'UNLIMITED STAPLES', 'EVERY DOOR OPENS', 'START ON FLOOR'],
   back: 'BACK',
+};
+
+/** What the machine says while it starts up. None of it is a real product, and one line is different each time. */
+export const startup = {
+  maker: 'GOOD WITH COMPUTERS. A MINE COMPANY. 1993',
+  memory: 'K OF MEMORY. YOU WILL NOT NEED ALL OF IT.',
+  lines: [
+    'DRIVE A: PLEASE INSERT DRIVE A.',
+    'DRIVE C: FOUND. IT WAS UNDER DRIVE B.',
+    'HIMOM.SYS     LOADED. SHE SAYS YOU NEVER CALL.',
+    'PATIENCE.SYS  5.00 FOUND, 4.75 USABLE.',
+    'SNAIL.COM     RESIDENT. IT DOES NOT SAY WHERE.',
+    'MOUSE         NOT FOUND. IT WAS HERE A MOMENT AGO.',
+    "DO YOU HAVE A SOUND CARD? (Y/N) Y. WE'LL SEE.",
+    'MOLAR.DRV     LOADED. THE LICENSE REQUIRES IT.',
+    'RENAMING DOLLARS.EXE TO DENTIST.EXE ... MOSTLY.',
+  ],
+  hints: [
+    'HINT: IF A PICTURE HANGS CROOKED, OPEN IT.',
+    'HINT: DECAF DOES NOTHING. IT NEVER HAS.',
+    'HINT: THE SUPERVISOR IS IN A MEETING. RING THE BELL.',
+    'HINT: SAVE EVERY FORM 27-B FOR SOMEBODY IMPORTANT.',
+    'HINT: ABOVE 100 CAFFEINE YOU RUN, AND YOU SHAKE.',
+  ],
+  prompt: 'H:\\>',
+  skip: 'SPACE OR A TAP SKIPS THIS',
+  name: 'DENTIST',
+  oldName: 'DOLLARS', // it still runs
+  answers: {
+    HELP: 'THERE IS A DESK FOR THAT. IT IS NOT OPEN YET.',
+    DIR: 'DENTIST.EXE  DOLLARS.EXE  TAXES.93  SORRY.TXT',
+    MOM: 'SHE SAYS TO TAKE A COAT.',
+    SNAIL: 'IT HEARD YOU. GIVE IT TIME.',
+    FLOSS: 'THANK YOU. YOU ARE EARLY.',
+    EXIT: 'THIS IS THE OUTSIDE. YOU WERE NEVER IN.',
+  },
+  unknown: 'WE DO NOT KNOW THAT WORD. TRY HELP.',
 };
 
 /** The pirates. They are demons, and they are very proud. */

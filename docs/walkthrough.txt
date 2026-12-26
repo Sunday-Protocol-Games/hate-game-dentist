@@ -6,7 +6,7 @@
 
         COMPLETE WALKTHROUGH, ALL 21 FLOORS, WITH MAPS
 
-        Game version 0.3.0       Guide version 1.1
+        Game version 0.4.0       Guide version 1.2
         Plays in a browser       Free
 
 ===============================================================================
@@ -1033,6 +1033,19 @@
 
     On a phone, THE CREW'S MENU on the title screen has the useful ones.
 
+    The machine starts up before the game does. It takes about six seconds,
+    and Space or a tap skips it. If you type at it, it waits, and it knows
+    these words. Press Enter after each. None of them helps you.
+
+    HELP                There's a desk for that.
+    DIR                 What's on the disk.
+    MOM                 She worries.
+    SNAIL               It heard you.
+    FLOSS               Thanks you. It's too early to count as help.
+    EXIT                No.
+    DOLLARS             Runs the game under its old name. I use this one.
+    DENTIST             Runs the game.
+
 -------------------------------------------------------------------------------
  13. QUESTIONS                                                          [QUES]
 -------------------------------------------------------------------------------
@@ -1067,6 +1080,8 @@
  14. VERSION HISTORY                                                    [VERS]
 -------------------------------------------------------------------------------
 
+    1.2   The machine starts up first now, so there's a list of what you can
+          type at it. The game itself is still the same.
     1.1   They changed the name of the game. I had finished. I have changed
           the title at the top, and added the drill, which is the leaf
           blower, and two codes, one of which does nothing. All of the maps

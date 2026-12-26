@@ -4,6 +4,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { episodes } from '../content/levels/index.js';
+import { startup } from '../content/words.js';
 import { cheats } from '../src/game/cheats.js';
 import { Floor } from '../src/game/floor.js';
 import { Game } from '../src/game/game.js';
@@ -42,6 +43,48 @@ function startPlaying({ episode = 0 } = {}) {
 function type(game, word) {
   for (const letter of word) game.type(letter);
 }
+
+/** Turns the machine on, and lets it run for some seconds. */
+function turnOn(seconds, options) {
+  const game = new Game();
+  game.turnOn(options);
+  for (let tick = 0; tick < seconds / TICK; tick++) game.step({});
+  return game;
+}
+
+test('the machine starts up by itself, in less than eight seconds', () => {
+  assert.equal(turnOn(3).mode, 'startup');
+  assert.equal(turnOn(8).mode, 'intro');
+  assert.equal(turnOn(2, { quick: true }).mode, 'intro');
+});
+
+test('the machine waits for somebody who types at it, and answers', () => {
+  const game = turnOn(1);
+  type(game, 'momx\b\n');
+  for (let tick = 0; tick < 20 / TICK; tick++) game.step({});
+  assert.equal(game.mode, 'startup');
+  assert.deepEqual(game.startup.said, [{ command: 'MOM', answer: startup.answers.MOM }]);
+  type(game, 'constructor\n');
+  assert.equal(game.startup.said[1].answer, startup.unknown);
+  type(game, 'dentist\n');
+  assert.equal(game.mode, 'intro');
+  assert.equal(game.oldName, false);
+});
+
+test('the old name still runs the game, under its old name', () => {
+  const game = turnOn(1);
+  type(game, 'dollars\n');
+  assert.equal(game.mode, 'intro');
+  assert.equal(game.oldName, true);
+});
+
+test('each start can have another hint', () => {
+  const hints = startup.hints.map((_, index) => {
+    const game = turnOn(0, { pick: (index + 0.5) / startup.hints.length });
+    return game.startup.lines.at(-1);
+  });
+  assert.deepEqual(hints, startup.hints);
+});
 
 test('from the intro to the first floor', () => {
   const game = startPlaying({ episode: 2 });

@@ -11,6 +11,7 @@ import { Controls } from './controls.js';
 
 const MOST_TICKS_AT_ONCE = 5;
 const TUNES = {
+  startup: null,
   intro: 'crack',
   trainer: 'crack',
   briefing: null,
@@ -18,6 +19,8 @@ const TUNES = {
   asleep: 'lullaby',
   tally: 'tally',
 };
+
+let hasStartedUp = false; // until the page is closed, because the game stores nothing
 
 /**
  * Runs the game in any cabinet that has the parts for it: a canvas, `stick` with its `knob`, the
@@ -47,13 +50,16 @@ export class Machine {
       { screen, stick, knob, fire, second },
       {
         onPress: (control) => this.#press(control),
-        onLetter: (letter) => this.#game.type(letter),
+        onLetter: (letter) => this.#type(letter),
         onSecond: () => (this.#secondDoes() ? 'use' : 'next'),
         canTurn: () => this.#game.mode === 'play',
+        isTyping: () => this.#game.mode === 'startup',
         signal: this.#listeners.signal,
       },
     );
     this.#listenToPage();
+    this.#game.turnOn({ pick: Math.random(), quick: hasStartedUp });
+    hasStartedUp = true;
 
     this.#frame = requestAnimationFrame((now) => {
       this.#lastFrameAt = now;
@@ -103,8 +109,8 @@ export class Machine {
   /** The first press only wakes the machine, because no browser allows a sound before it. */
   #press(control) {
     if (!this.#started) {
-      this.#started = true;
-      if (this.#soundWanted) this.#sound.start();
+      if (this.#game.mode === 'startup') this.#game.skipStartup();
+      this.#wake();
       return false;
     }
     if (control === 'plan') {
@@ -112,6 +118,18 @@ export class Machine {
       return false;
     }
     return true;
+  }
+
+  #wake() {
+    this.#started = true;
+    if (this.#soundWanted) this.#sound.start();
+  }
+
+  /** Typing at the machine while it starts up leaves it asleep, until what was typed runs the game. */
+  #type(letter) {
+    const wasStartingUp = this.#game.mode === 'startup';
+    this.#game.type(letter);
+    if (wasStartingUp && this.#game.mode !== 'startup') this.#wake();
   }
 
   /** What the second button would do: open something, go back, or change the tool. */
@@ -138,7 +156,7 @@ export class Machine {
 
     while (this.#ticksOwed >= 1) {
       this.#ticksOwed--;
-      if (this.#started) this.#tick();
+      if (this.#started || this.#game.mode === 'startup') this.#tick();
     }
     this.draw(this.#game, { started: this.#started });
     this.glass.refresh();

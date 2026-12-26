@@ -17,6 +17,7 @@ const HELD = {
   ' ': 'fire',
 };
 const PRESSED = { e: 'use', enter: 'use', q: 'next', m: 'plan' };
+const TYPED = { enter: '\n', backspace: '\b' };
 const TOOL_KEYS = ['stamp', 'stapler', 'punch', 'blower', 'form'];
 /** What the held controls mean in a menu. */
 const MENU = {
@@ -38,7 +39,7 @@ const THUMB_AIM = 0.05; // how much a thumb is forgiven
 
 /**
  * `onPress` is told about each press, and may return false to keep it from the game. `onLetter` is told
- * about each letter, for the codes. All listeners end when `signal` is aborted.
+ * about each letter, for the codes, and while `isTyping` about enter and backspace too. All listeners end when `signal` is aborted.
  */
 export class Controls {
   #held = {};
@@ -52,9 +53,10 @@ export class Controls {
 
   constructor(
     { screen, stick, knob, fire, second },
-    { onPress, onLetter, onSecond, canTurn, signal },
+    { onPress, onLetter, onSecond, canTurn, isTyping, signal },
   ) {
-    Object.assign(this, { screen, stick, knob, onPress, onLetter, onSecond, canTurn, signal });
+    Object.assign(this, { screen, stick, knob, onPress, onLetter, onSecond, canTurn });
+    Object.assign(this, { isTyping, signal });
     this.#listenToKeys();
     this.#listenToMouse();
     this.#listenToStick();
@@ -119,6 +121,14 @@ export class Controls {
       const key = event.key.toLowerCase();
       // On a button or a link, the space bar and the enter key already have a job.
       if ((key === ' ' || key === 'enter') && event.target.closest?.('button, a')) return;
+      if (this.isTyping()) {
+        const letter = TYPED[key] ?? (/^[a-z0-9]$/.test(key) ? key : null);
+        if (letter) {
+          event.preventDefault();
+          if (!event.repeat) this.onLetter(letter);
+          return;
+        }
+      }
       if (/^[a-z0-9]$/.test(key) && !event.repeat) this.onLetter(key);
       const control = HELD[key] ?? PRESSED[key];
       const tool = TOOL_KEYS[Number(key) - 1];

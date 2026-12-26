@@ -45,6 +45,12 @@ test('whatever is said while playing fits on two lines', () => {
   for (const text of textsIn(said)) assert.ok(wrap(text, 50).length <= 2, text);
 });
 
+test('what the machine says while it starts up fits on one line each', () => {
+  const { lines, hints, answers, unknown, maker, memory } = words.startup;
+  const said = [...lines, ...hints, ...Object.values(answers), unknown, maker, `4096 ${memory}`];
+  for (const text of said) assert.ok(text.length <= 52, text);
+});
+
 test('every story fits on the screen', () => {
   for (const { briefing, ending } of episodes) {
     for (const story of [briefing, ending]) {

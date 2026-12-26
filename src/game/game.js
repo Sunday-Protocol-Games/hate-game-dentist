@@ -6,6 +6,7 @@ import { CheatListener } from './cheats.js';
 import { Floor } from './floor.js';
 import { emptyPockets } from './player.js';
 import { TICK } from './rules.js';
+import { Startup } from './startup.js';
 
 const SECRET_FLOOR = 6;
 const LAST_FLOOR = 5;
@@ -16,7 +17,7 @@ const LETTERS_PER_SECOND = 45;
 export const TRAINER = ['caffeine', 'staples', 'copies', 'floor'];
 
 /**
- * The whole evening: the intro, the menus, the floors one after another, and what is said between them.
+ * The whole evening: the machine starting up, the intro, the menus, the floors one after another, and what is said between them.
  * `mode` says which of those it is now, and the picture draws that.
  */
 export class Game {
@@ -27,6 +28,7 @@ export class Game {
   skill = 1;
   number = 0; // of the floor, from 0
   floor = null;
+  startup = null;
   help = { caffeine: false, staples: false, copies: false, floor: 0 };
   hadHelp = false;
   oldName = false; // see the cheat FOURTEEN
@@ -54,8 +56,19 @@ export class Game {
     return Math.floor(this.time * LETTERS_PER_SECOND);
   }
 
+  /** Starts with the machine itself. Without this, the evening begins at the intro. */
+  turnOn(options) {
+    this.startup = new Startup(options);
+    this.#go('startup');
+  }
+
   step(keys) {
     this.time += TICK;
+    if (this.mode === 'startup') {
+      this.startup.time += TICK;
+      if (this.startup.isDone) this.skipStartup();
+      return;
+    }
     if (this.mode === 'play') return this.#play(keys);
     if (this.time < REST) return;
     for (const control of keys.pressed ?? []) this.#press(control);
@@ -67,6 +80,12 @@ export class Game {
 
   /** Any letter, whether or not it also does something. */
   type(letter) {
+    if (this.mode === 'startup') {
+      const runs = this.startup.type(letter);
+      if (runs === 'runOld') this.oldName = true;
+      if (runs) this.skipStartup();
+      return;
+    }
     if (this.mode !== 'play' || this.floor.ending) return;
     const answer = this.#cheats.hear(letter, this);
     if (!answer) return;
@@ -117,6 +136,10 @@ export class Game {
     if (control !== 'fire' && control !== 'use') return;
     this.events.push('accept');
     this[ON_FIRE[this.mode]]();
+  }
+
+  skipStartup() {
+    this.#go('intro');
   }
 
   skipIntro() {
