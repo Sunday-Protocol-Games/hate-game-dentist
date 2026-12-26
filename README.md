@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="art/banner.jpg" alt="A rendering made to look like a photograph: the box of Maximum Dentist, a Humans &amp; Tax Evasion adventure, stands on a wooden desk beside an old monitor that is running the game. On its cover, a wide-eyed man in a green suit and a dentist's head mirror holds up a rubber stamp and an envelope marked $14, and angels with clipboards close in behind him." width="960">
+  <img src="art/banner.jpg" alt="A rendering made to look like a photograph: the box of Maximum Dentist, a Humans &amp; Tax Evasion adventure, stands on a wooden desk beside an old monitor that is running the game. On its cover, a roaring man in a green suit and a dentist's head mirror stands on a mountain of filing cabinets under a burning sky. He raises a giant rubber stamp and an envelope marked $14, and furious angels with clipboards swarm up at him." width="960">
   <br><sub>There is no box. The game is real, and it is free.</sub>
 </p>
 
