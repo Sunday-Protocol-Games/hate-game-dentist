@@ -1,4 +1,4 @@
-// Copyright 2026 Sunday Protocol Games
+// Copyright 2027 Sunday Protocol Games
 // SPDX-License-Identifier: Apache-2.0
 
 // Every way to say the same few things: keys, a mouse, a stick on the screen, and two buttons.

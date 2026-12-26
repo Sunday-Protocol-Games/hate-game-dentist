@@ -1,4 +1,4 @@
-// Copyright 2026 Sunday Protocol Games
+// Copyright 2027 Sunday Protocol Games
 // SPDX-License-Identifier: Apache-2.0
 
 // The three people he has come to see. Each has a rule of its own, which it breaks for nobody.

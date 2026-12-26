@@ -1,4 +1,4 @@
-// Copyright 2026 Sunday Protocol Games. All rights reserved: see LICENSE.md.
+// Copyright 2027 Sunday Protocol Games. All rights reserved: see LICENSE.md.
 
 // The man himself, 48 by 56 squares. It is the author, and he asked for it.
 

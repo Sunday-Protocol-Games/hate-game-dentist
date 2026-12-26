@@ -1,4 +1,4 @@
-// Copyright 2026 Sunday Protocol Games. All rights reserved: see LICENSE.md.
+// Copyright 2027 Sunday Protocol Games. All rights reserved: see LICENSE.md.
 
 // His own hand, and what is in it, as he sees them. Each is 120 by 96 squares, and stands on the
 // bottom of the screen. `used` is true for the moment that he uses it.

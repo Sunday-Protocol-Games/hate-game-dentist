@@ -1,4 +1,4 @@
-// Copyright 2026 Sunday Protocol Games. All rights reserved: see LICENSE.md.
+// Copyright 2027 Sunday Protocol Games. All rights reserved: see LICENSE.md.
 
 import exactChange from './exact-change.js';
 import noManLeftOnHold from './no-man-left-on-hold.js';

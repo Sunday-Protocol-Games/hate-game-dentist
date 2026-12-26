@@ -1,4 +1,4 @@
-// Copyright 2026 Sunday Protocol Games. All rights reserved: see LICENSE.md.
+// Copyright 2027 Sunday Protocol Games. All rights reserved: see LICENSE.md.
 
 // The angels of the audit department, and whoever stands behind a counter. Each is 64 squares each
 // way, faces us, and has its feet at the bottom.

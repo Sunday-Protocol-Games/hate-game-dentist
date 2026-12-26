@@ -1092,7 +1092,7 @@
  15. LEGAL                                                              [LEGL]
 -------------------------------------------------------------------------------
 
-    Copyright 2026 Sunday Protocol Games. All rights reserved.
+    Copyright 2027 Sunday Protocol Games. All rights reserved.
 
     Maximum Dentist is free, and is one of the games of the tabletop
     roleplaying game Humans & Tax Evasion. https://humansandtaxevasion.com
