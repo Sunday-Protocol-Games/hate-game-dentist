@@ -40,9 +40,13 @@ export class Game {
   #pockets = emptyPockets();
   #afterSecret = 0;
   #seed = 0;
+  #first = 'intro'; // what comes after the machine has started up
 
-  constructor({ seed = 1040 } = {}) {
+  /** Without `pirates`, the crew's intro is left out. Their menu stays, because it's part of the game. */
+  constructor({ seed = 1040, pirates = true } = {}) {
     this.#seed = seed;
+    if (!pirates) this.#first = 'title';
+    this.mode = this.#first;
   }
 
   get level() {
@@ -197,7 +201,7 @@ export class Game {
   }
 
   skipStartup() {
-    this.#go('intro');
+    this.#go(this.#first);
   }
 
   skipIntro() {

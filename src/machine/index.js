@@ -28,11 +28,12 @@ let hasStartedUp = false; // until the page is closed, because the game stores n
  * Runs the game in any cabinet that has the parts for it: a canvas, `stick` with its `knob`, the
  * buttons `fire` and `second`, and `status`, which a screen reader reads out. `createGlass` puts the
  * picture on the canvas: see src/glass/. `awake` is for a page where somebody has already pressed
- * something to get here, so that the sound needn't wait for another press.
+ * something to get here, so that the sound needn't wait for another press. `pirates: false` leaves out the
+ * crew's intro, for a page that has pirates of its own.
  */
 export class Machine {
   #parts;
-  #game = new Game();
+  #game;
   #started = false;
   #held = false; // by whoever has opened a menu over it
   #lastFrameAt = 0;
@@ -54,7 +55,9 @@ export class Machine {
     status,
     sound = true,
     awake = false,
+    pirates = true,
   }) {
+    this.#game = new Game({ pirates });
     this.#parts = { fire, second, status };
     this.#soundWanted = sound;
 
@@ -166,12 +169,16 @@ export class Machine {
     }
   }
 
-  /** The first press only wakes the machine, because no browser allows a sound before it. */
+  /**
+   * The first press wakes the machine, because no browser allows a sound before it. On the title it counts as
+   * a press too, and anywhere else that's all it does.
+   */
   #press(control) {
     if (!this.#started) {
+      const isOnTitle = this.#game.mode === 'title';
       if (this.#game.mode === 'startup') this.#game.skipStartup();
       this.#wake();
-      return false;
+      return isOnTitle;
     }
     if (control === 'plan') {
       this.#game.togglePlan();
@@ -216,7 +223,7 @@ export class Machine {
 
     while (this.#ticksOwed >= 1) {
       this.#ticksOwed--;
-      if (this.#started || this.#game.mode === 'startup') this.#tick();
+      if (this.#started || this.#game.mode !== 'intro') this.#tick(); // the intro waits for a press
     }
     this.draw(this.#game, { started: this.#started });
     this.glass.refresh();

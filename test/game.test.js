@@ -413,3 +413,16 @@ test('a mouse can point at a line of the menu, and at nothing else', () => {
     assert.equal(game.choice, choice);
   }
 });
+
+test('without the pirates, it starts up and goes straight to the title', () => {
+  const game = new Game({ pirates: false });
+  game.turnOn();
+  const seen = new Set();
+  for (let tick = 0; tick < 8 / TICK; tick++) {
+    game.step({});
+    seen.add(game.mode);
+  }
+  assert.deepEqual([...seen], ['startup', 'title']);
+  press(game, 'down', 'fire');
+  assert.equal(game.mode, 'trainer', "the crew's menu is still there");
+});
