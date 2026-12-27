@@ -39,8 +39,9 @@ const THUMB_AIM = 0.05; // how much a thumb is forgiven
 
 /**
  * `onPress` is told about each press, and may return false to keep it from the game. `onLetter` is told
- * about each letter, for the codes, and while `isTyping` about enter and backspace too. While `isHeld`, nothing is heard. All
- * listeners end when `signal` is aborted.
+ * about each letter, for the codes, and while `isTyping` about enter and backspace too. `onPoint` is told how far down
+ * the glass a free mouse is, from 0 to 1, and `onMouseLost` when the browser has taken the mouse back, which is what
+ * Escape does. While `isHeld`, nothing is heard. All listeners end when `signal` is aborted.
  */
 export class Controls {
   #held = {};
@@ -51,13 +52,14 @@ export class Controls {
   #look = 0;
   #leaning = null;
   #thumb = false;
+  #freeing = false;
 
   constructor(
     { screen, stick, knob, fire, second },
-    { onPress, onLetter, onSecond, canTurn, isTyping, isHeld, signal },
+    { onPress, onLetter, onSecond, onPoint, onMouseLost, canTurn, isTyping, isHeld, signal },
   ) {
     Object.assign(this, { screen, stick, knob, onPress, onLetter, onSecond, canTurn });
-    Object.assign(this, { isTyping, isHeld, signal });
+    Object.assign(this, { onPoint, onMouseLost, isTyping, isHeld, signal });
     this.#listenToKeys();
     this.#listenToMouse();
     this.#listenToStick();
@@ -65,14 +67,14 @@ export class Controls {
     this.#listenToButton(second, () => this.onSecond());
   }
 
-  get #mouseTurns() {
+  get mouseTurns() {
     return document.pointerLockElement === this.screen;
   }
 
   /** What is down now, and whatever went down and up again since the last time this was called. */
   read() {
     const down = (name) => (this.#held[name] || this.#tapped[name] ? 1 : 0);
-    const turning = this.#mouseTurns;
+    const turning = this.mouseTurns;
     const sideways = down('d') - down('a');
     const keys = {
       ahead: clamp(down('ahead') - down('back') - this.#lean.y),
@@ -102,7 +104,14 @@ export class Controls {
   }
 
   freeMouse() {
-    if (this.#mouseTurns) document.exitPointerLock();
+    if (!this.mouseTurns || this.#freeing) return;
+    this.#freeing = true; // so that it isn't taken for somebody who pressed Escape
+    document.exitPointerLock();
+  }
+
+  /** Some browsers refuse, and then the keys still work, and so does another click. */
+  takeMouse() {
+    void Promise.resolve(this.screen.requestPointerLock?.()).catch(() => {});
   }
 
   #press(control) {
@@ -137,7 +146,9 @@ export class Controls {
         }
       }
       if (/^[a-z0-9]$/.test(key) && !event.repeat) this.onLetter(key);
-      const control = HELD[key] ?? PRESSED[key];
+      // In a menu, the enter key chooses.
+      const isChoosing = key === 'enter' && !this.canTurn();
+      const control = isChoosing ? 'fire' : (HELD[key] ?? PRESSED[key]);
       const tool = TOOL_KEYS[Number(key) - 1];
       if (tool) this.#tool = tool;
       if (!control) return;
@@ -145,6 +156,7 @@ export class Controls {
       if (event.repeat) return;
       this.#thumb = false;
       this.#press(control);
+      if (isChoosing) this.#held.fire = false;
     });
     this.#on(window, ['keyup'], (event) => {
       this.#held[HELD[event.key.toLowerCase()]] = false;
@@ -157,11 +169,11 @@ export class Controls {
   #listenToMouse() {
     const { screen } = this;
     this.#on(screen, ['pointerdown'], (event) => {
-      if (event.pointerType === 'mouse' && this.canTurn() && !this.#mouseTurns) {
-        // Some browsers refuse, and then the keys still work.
-        void Promise.resolve(screen.requestPointerLock?.()).catch(() => {});
+      if (event.pointerType === 'mouse' && this.canTurn() && !this.mouseTurns) {
+        this.takeMouse();
         return;
       }
+      this.#point(event);
       if (event.pointerType === 'touch' && this.canTurn()) this.#press('plan');
       else if (event.button === 0) this.#press('fire');
       else if (event.button === 2) this.#press('use');
@@ -170,9 +182,24 @@ export class Controls {
       if (event.target === screen) this.#held.fire = false;
     });
     this.#on(window, ['mousemove'], (event) => {
-      if (this.#mouseTurns) this.#look += event.movementX * MOUSE_TURN;
+      if (this.mouseTurns) this.#look += event.movementX * MOUSE_TURN;
+      else if (event.target === screen) this.#point(event);
     });
+    // Heard while it's held too, because the mouse can be lost to another window at any time.
+    const onChange = () => {
+      const wasAsked = this.#freeing;
+      this.#freeing = false;
+      if (!this.mouseTurns) {
+        if (!wasAsked) this.onMouseLost();
+      } else if (this.isHeld() || !this.canTurn()) this.freeMouse(); // it was granted too late
+    };
+    document.addEventListener('pointerlockchange', onChange, { signal: this.signal });
     this.#on(screen, ['contextmenu'], (event) => event.preventDefault());
+  }
+
+  #point({ clientY }) {
+    const box = this.screen.getBoundingClientRect();
+    this.onPoint((clientY - box.y) / box.height);
   }
 
   #listenToStick() {

@@ -7,6 +7,7 @@ import {
   crew,
   howTo,
   howToMore,
+  menu,
   nags,
   skills,
   startup as machine,
@@ -31,6 +32,14 @@ function backdrop(pen) {
   const color = ink('#6b1720');
   for (let y = 0; y < HEIGHT; y++)
     pen.memory.fill(shade(color, 256 - y * 0.75), y * WIDTH, (y + 1) * WIDTH);
+}
+
+const MENU_TOP = 86;
+const MENU_LINE = 22;
+
+/** Which line of the menu is this far down the picture, from 0 to 1. */
+export function menuLineAt(down) {
+  return Math.floor((down * HEIGHT - MENU_TOP + MENU_LINE / 2 - 4) / MENU_LINE);
 }
 
 /** A row of a menu, with a mark beside the one that is chosen. */
@@ -162,6 +171,15 @@ const screens = {
     pen.centered('WE HAVE WRITTEN THEM ON THE WALL.', 220, '#a9a2dc');
   },
 
+  /** Over the building, or over whatever else he was looking at. */
+  menu(pen, { choice, menuOptions }) {
+    sign(pen, menu.name, 34, 4, GOLD, '#7a3a12');
+    for (const [index, does] of menuOptions.entries())
+      row(pen, menu.options[does][0], MENU_TOP + index * MENU_LINE, index === choice);
+    pen.centered(menu.options[menuOptions[choice]][1], 173, GOLD);
+    pen.centered(menu.kept, 185, CREAM);
+  },
+
   help(pen) {
     backdrop(pen);
     sign(pen, 'HOW TO DO THIS', 14, 3, GOLD, '#7a3a12');
@@ -169,7 +187,7 @@ const screens = {
       pen.text(keys, 26, 54 + index * 14, GOLD);
       pen.text(does, 168, 54 + index * 14, CREAM);
     }
-    for (const [index, line] of howToMore.entries()) pen.centered(line, 145 + index * 13, CREAM);
+    for (const [index, line] of howToMore.entries()) pen.centered(line, 152 + index * 12, CREAM);
     row(pen, 'ALL RIGHT', 216, true);
   },
 
@@ -282,12 +300,14 @@ function story(pen, game) {
   }
   if (left > 0)
     pen.centered(
-      game.mode === 'ending' ? 'PRESS THE RED BUTTON' : 'PRESS THE RED BUTTON, AND GO IN',
+      (game.under?.mode ?? game.mode) === 'ending'
+        ? 'PRESS THE RED BUTTON'
+        : 'PRESS THE RED BUTTON, AND GO IN',
       226,
       GOLD,
     );
 }
 
-export function drawScreen(pen, game, options) {
-  screens[game.mode](pen, game, options);
+export function drawScreen(pen, mode, game, options) {
+  screens[mode](pen, game, options);
 }

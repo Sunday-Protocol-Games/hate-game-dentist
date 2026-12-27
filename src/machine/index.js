@@ -2,14 +2,16 @@
 // SPDX-License-Identifier: Apache-2.0
 
 import { episodes } from '../../content/levels/index.js';
-import { asleep, buttons as words, tally } from '../../content/words.js';
+import { asleep, buttons as words, menu, tally } from '../../content/words.js';
 import { Game } from '../game/game.js';
 import { TICKS_PER_SECOND } from '../game/rules.js';
 import { createPicture } from '../picture/index.js';
+import { menuLineAt } from '../picture/screens.js';
 import { Sound } from '../sound/index.js';
 import { Controls } from './controls.js';
 
 const MOST_TICKS_AT_ONCE = 5;
+const SAME_PRESS = 300; // milliseconds
 const TUNES = {
   startup: null,
   intro: 'crack',
@@ -38,6 +40,8 @@ export class Machine {
   #frame = 0;
   #sound = new Sound();
   #soundWanted;
+  #mouseWasTaken = false; // when the menu opened, so that he can have it back
+  #mouseLostAt = -Infinity;
   #listeners = new AbortController();
 
   constructor({
@@ -63,6 +67,8 @@ export class Machine {
         onPress: (control) => this.#press(control),
         onLetter: (letter) => this.#type(letter),
         onSecond: () => (this.#secondDoes() ? 'use' : 'next'),
+        onPoint: (down) => this.#game.pointAt(menuLineAt(down)),
+        onMouseLost: () => this.#loseMouse(),
         canTurn: () => this.#game.mode === 'play',
         isTyping: () => this.#game.mode === 'startup',
         isHeld: () => this.#held,
@@ -107,6 +113,22 @@ export class Machine {
     this.#settle();
   }
 
+  /**
+   * For Escape, wherever the page hears it. It opens the game's menu, or closes it, and returns true. False
+   * means that the game has no menu here, so that the page may open one of its own.
+   */
+  menu() {
+    if (this.#held || !this.#started) return false;
+    // The Escape that took the mouse away has already opened it. Some browsers report that key as well.
+    if (performance.now() - this.#mouseLostAt < SAME_PRESS) return true;
+    const wasPlaying = this.#game.mode === 'play';
+    const hadMouse = this.controls.mouseTurns;
+    if (!this.#game.toggleMenu()) return false;
+    if (wasPlaying) this.#mouseWasTaken = hadMouse;
+    this.controls.release();
+    return true;
+  }
+
   stop() {
     cancelAnimationFrame(this.#frame);
     this.controls.freeMouse();
@@ -117,6 +139,14 @@ export class Machine {
 
   get #paused() {
     return this.#held || document.hidden;
+  }
+
+  /** Escape gives the mouse back before the game can hear it, so losing the mouse is how it knows. */
+  #loseMouse() {
+    if (this.#held || this.#game.mode !== 'play') return;
+    this.menu();
+    this.#mouseWasTaken = true;
+    this.#mouseLostAt = performance.now();
   }
 
   /** After anything that pauses it, or stops pausing it. */
@@ -201,6 +231,12 @@ export class Machine {
       if (event === 'hit') navigator.vibrate?.(40);
     }
     if (game.mode !== 'play') this.controls.freeMouse();
+    else if (this.#mouseWasTaken) {
+      this.#mouseWasTaken = false;
+      this.controls.takeMouse();
+    }
+    if (game.mode === 'title') this.#mouseWasTaken = false;
+    this.#sound.hush(Boolean(game.under));
     this.#sound.play(tuneFor(game));
   }
 
@@ -216,11 +252,13 @@ export class Machine {
     );
     setText(second, does || words.next);
     second.toggleAttribute('data-now', playing && Boolean(does));
-    setText(status, { asleep: asleep.name, tally: tally.name }[mode] ?? '');
+    const line = mode === 'menu' && menu.options[this.#game.menuOptions[this.#game.choice]][0];
+    setText(status, line || ({ asleep: asleep.name, tally: tally.name }[mode] ?? ''));
   }
 }
 
-function tuneFor({ mode, episode, level }) {
+function tuneFor({ mode: now, under, episode, level }) {
+  const mode = under?.mode ?? now;
   if (mode === 'play' || mode === 'plan') return level.tune ?? episodes[episode].tune;
   return mode in TUNES ? TUNES[mode] : 'march';
 }

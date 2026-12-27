@@ -28,6 +28,7 @@ export class Sound {
   #tune = null;
   #step = 0;
   #nextStepAt = 0;
+  #hushed = false;
 
   start() {
     if (!this.#chip) {
@@ -69,6 +70,11 @@ export class Sound {
     if (this.#chip) this.#nextStepAt = this.#chip.now + SOON;
   }
 
+  /** Stops the music where it is, and lets the effects be heard. For a menu. */
+  hush(on) {
+    this.#hushed = on;
+  }
+
   effect(name) {
     if (this.#playing) effects[name]?.(this.#chip, this.#chip.now + 0.005);
   }
@@ -79,7 +85,7 @@ export class Sound {
    */
   #playAhead() {
     const tune = tunes[this.#tune];
-    if (!tune) return;
+    if (!tune || this.#hushed) return;
     const { now } = this.#chip;
     if (this.#nextStepAt < now - 0.3) this.#nextStepAt = now + SOON;
     while (this.#nextStepAt < now + LOOK_AHEAD) {

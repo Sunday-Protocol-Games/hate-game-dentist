@@ -329,3 +329,87 @@ test('but not by walking past everybody', () => {
   );
   assert.ok(asleep.length >= 3, `only ${asleep.length} of 5 fell asleep`);
 });
+
+test('Escape opens a menu over the game, which waits, and closes it again', () => {
+  const game = startPlaying();
+  for (let tick = 0; tick < 60; tick++) game.step({ ahead: 1 });
+  const { x, y } = game.floor.player;
+  const { time } = game.floor;
+  assert.equal(game.toggleMenu(), true);
+  assert.equal(game.mode, 'menu');
+  for (let tick = 0; tick < 300; tick++) game.step({ ahead: 1, fire: true });
+  assert.equal(game.toggleMenu(), true);
+  assert.equal(game.mode, 'play');
+  assert.deepEqual([game.floor.player.x, game.floor.player.y, game.floor.time], [x, y, time]);
+});
+
+test('the menu can start the floor again, explain, and leave the building', () => {
+  const game = startPlaying();
+  const before = game.floor;
+  game.toggleMenu();
+  press(game, 'down', 'down', 'fire');
+  assert.equal(game.mode, 'help');
+  press(game, 'fire');
+  assert.deepEqual([game.mode, game.choice], ['menu', 2], 'the leaflet goes back to the menu');
+  press(game, 'up', 'fire');
+  assert.equal(game.mode, 'play');
+  assert.notEqual(game.floor, before);
+  assert.equal(game.number, 0);
+  game.toggleMenu();
+  press(game, 'up', 'fire');
+  assert.deepEqual([game.mode, game.under], ['title', null]);
+  press(game, 'up', 'fire', 'fire');
+  assert.deepEqual(
+    [game.mode, game.choice],
+    ['title', 2],
+    'from the title, it goes back to the title',
+  );
+});
+
+test('the menu opens over the plan and the story, and gives them back', () => {
+  const game = startPlaying();
+  game.togglePlan();
+  game.toggleMenu();
+  game.togglePlan();
+  assert.equal(game.mode, 'menu', 'M does nothing in the menu');
+  press(game, 'use');
+  assert.equal(game.mode, 'plan');
+
+  const reading = new Game();
+  press(reading, 'fire', 'fire', 'fire', 'fire');
+  assert.equal(reading.mode, 'briefing');
+  for (let tick = 0; tick < 60; tick++) reading.step({});
+  const { lettersShown } = reading;
+  reading.toggleMenu();
+  assert.ok(!reading.menuOptions.includes('startOver'), 'there is no floor yet');
+  for (let tick = 0; tick < 60; tick++) reading.step({});
+  reading.toggleMenu();
+  assert.deepEqual([reading.mode, reading.lettersShown], ['briefing', lettersShown]);
+});
+
+test('on the title and before it, Escape is left to the page', () => {
+  assert.equal(turnOn(1).toggleMenu(), false);
+  const game = new Game();
+  assert.equal(game.toggleMenu(), false);
+  press(game, 'fire');
+  assert.equal(game.mode, 'title');
+  assert.equal(game.toggleMenu(), false);
+  press(game, 'fire');
+  assert.equal(game.toggleMenu(), true, 'it goes back from a page of the menu');
+  assert.equal(game.mode, 'title');
+});
+
+test('a mouse can point at a line of the menu, and at nothing else', () => {
+  const game = startPlaying();
+  game.pointAt(2);
+  assert.equal(game.choice, 0);
+  game.toggleMenu();
+  for (const [at, choice] of [
+    [2, 2],
+    [-1, 2],
+    [9, 2],
+  ]) {
+    game.pointAt(at);
+    assert.equal(game.choice, choice);
+  }
+});

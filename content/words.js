@@ -102,6 +102,7 @@ export const howTo = [
   ['1 TO 5, OR Q', 'CHANGE THE TOOL'],
   ['M', 'THE FLOOR PLAN'],
   ['CLICK THE GLASS', 'TURN WITH THE MOUSE'],
+  ['ESCAPE', 'THE MENU'],
 ];
 export const howToMore = [
   'CAFFEINE IS ALL THAT KEEPS YOU GOING.',
@@ -121,6 +122,18 @@ export const trainer = {
   name: "LEGION'S MENU",
   options: ['UNLIMITED CAFFEINE', 'UNLIMITED STAPLES', 'EVERY DOOR OPENS', 'START ON FLOOR'],
   back: 'BACK',
+};
+
+/** The menu that opens over the game. Each line is what it says, and what is said under it. */
+export const menu = {
+  name: 'PLEASE HOLD',
+  options: {
+    resume: ['BACK IN LINE', 'NOBODY TOOK YOUR PLACE. NOBODY WANTED IT.'],
+    startOver: ['START THIS FLOOR AGAIN', 'WITH WHATEVER YOU BROUGHT TO IT.'],
+    readHelp: ['HOW TO DO THIS', 'THERE WAS A LEAFLET.'],
+    goHome: ['LEAVE THE BUILDING', 'IT DOES NOT SAVE. LEGION CAN GET YOU BACK IN.'],
+  },
+  kept: 'YOUR FOURTEEN DOLLARS ARE STILL IN YOUR HAND.',
 };
 
 /** What the machine says while it starts up. None of it is a real product, and one line is different each time. */

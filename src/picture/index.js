@@ -28,13 +28,19 @@ export function createPicture(canvas) {
   const pen = new Pen();
   const view = new View(pen);
 
+  const draw = (mode, game, options) => {
+    if (mode === 'plan') return drawPlan(pen, game.floor);
+    if (mode === 'play' || mode === 'asleep') drawFloor(pen, view, game, options);
+    if (mode !== 'play') drawScreen(pen, mode, game, options);
+  };
+
   return (game, { started }) => {
     const options = { calm: calm.matches, started };
-    if (game.mode === 'play' || game.mode === 'asleep') {
-      drawFloor(pen, view, game, options);
-      if (game.mode === 'asleep') drawScreen(pen, game, options);
-    } else if (game.mode === 'plan') drawPlan(pen, game.floor);
-    else drawScreen(pen, game, options);
+    draw(game.mode === 'menu' ? game.under.mode : game.mode, game, options);
+    if (game.mode === 'menu') {
+      pen.dim(0, 0, WIDTH, HEIGHT, 60);
+      drawScreen(pen, 'menu', game, options);
+    }
 
     smallContext.putImageData(pen.image, 0, 0);
     context.drawImage(small, 0, 0, canvas.width, canvas.height);

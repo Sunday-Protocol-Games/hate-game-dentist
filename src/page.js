@@ -25,6 +25,15 @@ function connectSwitch(button, change) {
   });
 }
 
+/** Escape is also how a browser leaves the full screen, and takes the mouse back. The machine allows for that. */
+window.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && !event.repeat && machine.menu()) event.preventDefault();
+});
+find('#menu').addEventListener('click', ({ currentTarget }) => {
+  machine.menu();
+  currentTarget.blur(); // so that the space bar is the game's again
+});
+
 connectSwitch(find('#sound'), (on) => machine.setSound(on));
 connectSwitch(find('#glass'), (on) => machine.setGlass(on));
 

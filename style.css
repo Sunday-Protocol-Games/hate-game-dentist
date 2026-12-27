@@ -432,3 +432,18 @@ footer a {
       minmax(9rem, 1fr);
   }
 }
+
+/* A narrow phone: the name has a row, and the buttons have the next one. */
+@media (max-width: 30rem) {
+  header {
+    flex-wrap: wrap;
+  }
+
+  header h1 {
+    flex: 1 0 100%;
+  }
+
+  header button {
+    flex: 1;
+  }
+}

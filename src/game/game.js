@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: Apache-2.0
 
 import { episodes } from '../../content/levels/index.js';
+import { menu } from '../../content/words.js';
 import { CheatListener } from './cheats.js';
 import { Floor } from './floor.js';
 import { emptyPockets } from './player.js';
@@ -34,6 +35,7 @@ export class Game {
   oldName = false; // see the cheat FOURTEEN
   finished = new Set();
   events = [];
+  under = null; // what the menu is open over: a mode, and where it had got to
   #cheats = new CheatListener();
   #pockets = emptyPockets();
   #afterSecret = 0;
@@ -109,7 +111,63 @@ export class Game {
     else if (this.mode === 'plan') this.#go('play');
   }
 
+  /**
+   * What Escape does. It opens the menu over the game, or closes it, or goes back from a page of the title's
+   * menu. False means that there is nothing here for it to do.
+   */
+  toggleMenu() {
+    if (this.mode === 'menu') this.resume();
+    else if (this.mode === 'help') this.closeHelp();
+    else if (BACK[this.mode]) this.#go(BACK[this.mode]);
+    else if (HAS_MENU.includes(this.mode)) {
+      const { mode, time, choice } = this;
+      this.under = { mode, time, choice };
+      this.#go('menu');
+    } else return false;
+    this.events.push('choose');
+    return true;
+  }
+
+  /** The lines of the menu, by what they do. Between floors, there is no floor to start again. */
+  get menuOptions() {
+    const isOnFloor = ['play', 'plan'].includes(this.under?.mode);
+    return Object.keys(menu.options).filter((does) => does !== 'startOver' || isOnFloor);
+  }
+
+  /** Chooses a line without pressing it, for a mouse that is pointing at it. */
+  pointAt(choice) {
+    if (this.mode !== 'menu' || choice === this.choice || !this.menuOptions[choice]) return;
+    this.choice = choice;
+    this.events.push('choose');
+  }
+
+  pickMenu() {
+    this[this.menuOptions[this.choice]]();
+  }
+
+  resume() {
+    const { mode, time, choice } = this.under;
+    this.under = null;
+    this.#go(mode, choice);
+    this.time = time;
+  }
+
+  startOver() {
+    this.under = null;
+    this.#enter(this.number);
+  }
+
+  readHelp() {
+    this.#go('help');
+  }
+
+  goHome() {
+    this.under = null;
+    this.#go('title');
+  }
+
   get choices() {
+    if (this.mode === 'menu') return this.menuOptions.length;
     return { title: 3, trainer: TRAINER.length + 1, episodes: 3, skills: 3 }[this.mode] ?? 1;
   }
 
@@ -129,9 +187,9 @@ export class Game {
     if (this.mode === 'trainer' && (control === 'left' || control === 'right')) {
       return this.#adjust(control === 'right' ? 1 : -1);
     }
-    if (control === 'use' && BACK[this.mode]) {
-      this.events.push('choose');
-      return this.#go(BACK[this.mode]);
+    if (control === 'use' && (BACK[this.mode] || ['menu', 'help'].includes(this.mode))) {
+      this.toggleMenu();
+      return;
     }
     if (control !== 'fire' && control !== 'use') return;
     this.events.push('accept');
@@ -195,8 +253,11 @@ export class Game {
     this.#go('play');
   }
 
+  /** It can be read from the title, and from the menu over the game. */
   closeHelp() {
-    this.#go('title', 2);
+    if (!this.under) return this.#go('title', 2);
+    this.#go('menu');
+    this.choice = this.menuOptions.indexOf('readHelp');
   }
 
   #adjust(by) {
@@ -241,6 +302,7 @@ const ON_FIRE = {
   title: 'pickTitle',
   trainer: 'pickTrainer',
   help: 'closeHelp',
+  menu: 'pickMenu',
   episodes: 'pickEpisode',
   skills: 'pickSkill',
   briefing: 'readOn',
@@ -249,4 +311,5 @@ const ON_FIRE = {
   tally: 'nextFloor',
   ending: 'readOn',
 };
-const BACK = { trainer: 'title', help: 'title', episodes: 'title', skills: 'episodes' };
+const BACK = { trainer: 'title', episodes: 'title', skills: 'episodes' };
+const HAS_MENU = ['briefing', 'play', 'plan', 'asleep', 'tally', 'ending'];
