@@ -39,7 +39,8 @@ const THUMB_AIM = 0.05; // how much a thumb is forgiven
 
 /**
  * `onPress` is told about each press, and may return false to keep it from the game. `onLetter` is told
- * about each letter, for the codes, and while `isTyping` about enter and backspace too. All listeners end when `signal` is aborted.
+ * about each letter, for the codes, and while `isTyping` about enter and backspace too. While `isHeld`, nothing is heard. All
+ * listeners end when `signal` is aborted.
  */
 export class Controls {
   #held = {};
@@ -53,10 +54,10 @@ export class Controls {
 
   constructor(
     { screen, stick, knob, fire, second },
-    { onPress, onLetter, onSecond, canTurn, isTyping, signal },
+    { onPress, onLetter, onSecond, canTurn, isTyping, isHeld, signal },
   ) {
     Object.assign(this, { screen, stick, knob, onPress, onLetter, onSecond, canTurn });
-    Object.assign(this, { isTyping, signal });
+    Object.assign(this, { isTyping, isHeld, signal });
     this.#listenToKeys();
     this.#listenToMouse();
     this.#listenToStick();
@@ -112,7 +113,13 @@ export class Controls {
   }
 
   #on(target, types, listener) {
-    for (const type of types) target.addEventListener(type, listener, { signal: this.signal });
+    for (const type of types) {
+      const isLettingGo = ['keyup', 'pointerup', 'pointercancel', 'blur'].includes(type);
+      const hear = (event) => {
+        if (isLettingGo || !this.isHeld()) listener(event);
+      };
+      target.addEventListener(type, hear, { signal: this.signal });
+    }
   }
 
   #listenToKeys() {

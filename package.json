@@ -1,6 +1,6 @@
 {
   "name": "maximum-dentist",
-  "version": "0.4.4",
+  "version": "0.5.0",
   "description": "A game of corridors about paying a bill in person. There is no dentist in it.",
   "private": true,
   "license": "SEE LICENSE IN LICENSE.md",

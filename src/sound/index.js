@@ -20,7 +20,7 @@ const VOICES = {
   bass: { loud: 0.42, long: 0.8, wave: 'sawtooth', soft: 520 },
 };
 
-/** The music and the effects. Until `start` is called, which needs a key press or a tap, it is silent. */
+/** The music and the effects. Until `start` is called it is silent, and until somebody has pressed something. */
 export class Sound {
   #chip = null;
   #playing = false;
@@ -58,7 +58,7 @@ export class Sound {
   }
 
   resume() {
-    if (this.#playing && this.#chip.audio.state === 'suspended') void this.#chip.audio.resume();
+    if (this.#playing && this.#chip.audio.state !== 'running') void this.#chip.audio.resume();
   }
 
   /** `name` is a tune in content/tunes.js, or null for none. A tune already playing goes on. */
