@@ -32,6 +32,17 @@ It's one of the games of the tabletop roleplaying game
   <img src="art/mail.png" alt="A brick mail room, with conveyor belts and two auditors" width="312">
 </p>
 
+## The manual
+
+<p align="center">
+  <img src="art/manual.jpg" alt="Pages of the manual. Two are from the movie: a storm over a city at night, and the dentist on a roof with his enormous drill, under the words He took an oath. They took his parking space. Two are plain pages from the county: how to start, and the angels" width="940">
+</p>
+
+There's a [manual](manual/maximum-dentist-manual.pdf), as there used to be one in the box, and a
+[booklet](manual/maximum-dentist-manual-booklet.pdf) of it to print, fold and staple. It was finished on a Thursday, for
+_Fourteen Dollars_. The plain pages are from then, and what they say about the game is true. The shiny ones came with the
+license. They tell the whole movie, and none of it is in the game.
+
 ## Run it
 
 You need [Node.js](https://nodejs.org) 22 or later. There is nothing to install.
@@ -60,6 +71,7 @@ coffee cup is drawn by code when it's first needed. [How it works](docs/how-it-w
 | `content/art/`    | The walls, the angels, the tools and the face                     |
 | `content/`        | The writing and the tunes                                         |
 | `art/`            | The box, the logos and the screenshots                            |
+| `manual/`         | The printed manual, to read or to fold                            |
 | `test/`           | Checks every floor, and has a bot play them all                   |
 
 ## Rules for changing it
